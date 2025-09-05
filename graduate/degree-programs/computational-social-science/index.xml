@@ -1,0 +1,130 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Computational Social Science</title>
+
+
+<text>
+<![CDATA[  
+<xml/>
+  
+]]>
+</text>
+<abouttheprogramtext name="About the Program">
+<![CDATA[
+<p><strong>Do you have a social science degree? Make it count. </strong></p>
+<p>Do you have a degree in economics, history, political science, psychology, sociology, global studies, or another social science? Berkeley Master's in Computational Social Science (MaCSS) believes social scientists make good data analysts because they understand what data mean and how data analysis can affect people, communities, and the economy.</p>
+<p>The MaCSS program will teach you to integrate social science theories and findings with statistical training and computational skills to solve real-world social problems. We will give you practical skills in the analysis and interpretation of social data—data about people, communities, organizations, and their interactions—and prepare you for a job as a data analyst in business, government, or the nonprofit world.</p>
+<p><strong>Please note:</strong> This program is not intended for students who have computer science, data science, or statistics bachelor's degrees.</p>
+<div class="gmail_default"> </div>
+]]>
+</abouttheprogramtext>
+<admissionstext name="Admissions">
+<![CDATA[
+ <h3><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Applying for Graduate Admission</span></h3> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Thank you for considering UC Berkeley for graduate study! UC Berkeley offers more than 120 graduate programs representing the breadth and depth of interdisciplinary scholarship. The <a href="https://grad.berkeley.edu/admissions/choosing-your-program/list/">Graduate Division hosts a complete list</a> of graduate academic programs, departments, degrees offered, and application deadlines can be found on the </span>Graduate Division website.</p> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Prospective students must submit an online application to be considered for admission, in addition to any supplemental materials specific to the program for which they are applying. The online application and steps to take to apply can be found on the </span><a href="https://grad.berkeley.edu/admissions/steps-to-apply/">Graduate Division website</a>.</p> <h3><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Admission Requirements</span></h3> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">The minimum graduate admission requirements are:</span></p> <ol> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">A bachelor’s degree or recognized equivalent from an accredited institution;</span></p> 	</li> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">A satisfactory scholastic average, usually a minimum grade-point average (GPA) of 3.0 (B) on a 4.0 scale; and</span></p> 	</li> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Enough undergraduate training to do graduate work in your chosen field.</span></p> 	</li> </ol> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">For a list of requirements to complete your graduate application, please see the </span><a href="https://grad.berkeley.edu/admissions/steps-to-apply/requirements/#">Graduate Division’s Admissions Requirements page</a>. It is also important to check with the program or department of interest, as they may have additional requirements specific to their program of study and degree. Department contact information can be found <a href="https://guide.berkeley.edu/2024-25/graduate/degree-programs/">here</a>.</p> <h3>Where to apply?</h3> <p><span id="docs-internal-guid-8bf82ab4-7fff-874b-aaba-069d2c6bbb54">Visit the Berkeley Graduate Division </span><a href="http://grad.berkeley.edu/admissions/apply/">application page</a>.</p>
+<h4><span style="font-size:1em">Admission to the Program</span></h4>
+<p>We take a holistic approach to reviewing applications, paying attention to the demonstrated ability to overcome hardships and non-traditional educational and career paths. Applicants must have an undergraduate degree (or its equivalent) in a social science discipline to be eligible for admission to the MaCSS program. This includes (but is not limited to) disciplines like anthropology, demography, economics, geography, history, linguistics, psychology, political science, and sociology, as well as interdisciplinary social-science programs like global studies and political economy. We are looking for undergraduate students in their final year of study and early-career professionals who are eager to learn new statistical and computing tools and techniques, and to use them to generate new insights into social data and solve real-world problems. A complete list of admissions criteria and requirements can be found on the <a href="https://grad.berkeley.edu/admissions/steps-to-apply/apply/" target="_blank">Graduate Division website</a>.</p>
+<h5>MaCSS Application requirements:</h5>
+<ul>
+	<li>Online Application for Admission</li>
+	<li>Personal Statement -Transcripts</li>
+	<li>Two Letters of recommendation</li>
+	<li>Proof of Proficiency in English</li>
+	<li>Quantitative Skills Statement</li>
+	<li>Resume</li>
+	<li>Video/ Audio Submission</li>
+</ul>
+<h5>Statement of Purpose</h5>
+<p>The statement of purpose should convey why an applicant is interested in the MaCSS program, their interest in using their social science knowledge to interpret social data using computational methods and statistical analysis, and how this degree aligns with their professional and personal interests.</p>
+<h5>Personal Statement</h5>
+<p>An applicant’s personal statement allows the admission committee to gain insight into who applicants are as people. Applicants can share how they’ve overcome challenges or barriers to education, their ability to work collaboratively with people from diverse backgrounds, or the implications of social data analysis on marginalized or underrepresented groups.</p>
+<h5>Quantitative Statement</h5>
+<p>The quantitative statement allows applicants to highlight their quantitative skills and experience in academic and/or professional settings. We expect applicants to have a wide range of experience with quantitative skills. For that reason, we designed the MaCSS curriculum to bring all students up to speed by the end of Summer Sessions.</p>
+]]>
+</admissionstext>
+<mastersdegreerequirementstext name="Master's Degree Requirements">
+<![CDATA[
+<h3>Course Requirements</h3>
+<table class="sc_courselist fullHeight" width="100%">
+<caption class="hidden noscript">Course List</caption>
+<colgroup><col class="codecol"/><col class="titlecol"/><col align="char" char="." class="hourscol"/></colgroup><thead><tr class="hidden noscript"><th scope="col">Code</th><th scope="col">Title</th><th scope="col" class="hourscol">Units</th></tr></thead><tbody><tr class="even areaheader  firstrow"><td colspan="2"><span class="courselistcomment areaheader ">Summer Boot Camp Required Courses (6 units)</span> <sup>1</sup></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span></div></td><td>Introduction to Computing [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></div></td><td>Introduction to Applied Statistics [3]</td><td class="hourscol"/></tr>
+<tr class="odd areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Fall Required Courses (14 units)</span></td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 211">COMPSS 211</span></div></td><td>Advanced Computing [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 212">COMPSS 212</span></div></td><td>Applied Statistics I [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 213">COMPSS 213</span></div></td><td>Data, Ethics and Society [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 214A">COMPSS 214A</span></div></td><td>Computational Social Science 1A [1.5]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 214B">COMPSS 214B</span></div></td><td>Computational Soc Sci 1B [1.5]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 215">COMPSS 215</span></div></td><td>Career Development I [2]</td><td class="hourscol"/></tr>
+<tr class="even areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Spring Courses (14 units)</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 221">COMPSS 221</span></div></td><td>Data Visualization [2]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 222">COMPSS 222</span></div></td><td>Applied Statistics II [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 224A">COMPSS 224A</span></div></td><td>Forced Out: Decoding Housing Displacement through Data [1.5]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 224B">COMPSS 224B</span></div></td><td>Quantitative Political Risk Analysis [1.5]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 225">COMPSS 225</span></div></td><td>Mastering the Corporate Arena: Strategic Skills for Professional Success [2]</td><td class="hourscol"/></tr>
+<tr class="even lastrow"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSS 230">COMPSS 230</span></div></td><td>Capstone Project [4]</td><td class="hourscol"/></tr>
+</tbody></table>
+
+<dl class="sc_footnotes" aria-label="Footnotes"><dt> <sup> 1 </sup> </dt><dd><p class="noindent">All students are required to take the summer boot camp courses; however, students can waive out of this requirement by passing MaCSS waiver exams in statistics and computing methods in May prior to enrollment.</p></dd></dl>
+<h3>Comprehensive Exam - Plan II</h3>
+<p>Students are required to submit an individual written report that covers the knowledge and skills related to data analysis at the level expected of a MaCSS degree recipient. This will include a self-assessment and summary of what they have learned from courses in the summer, fall, and spring, including how what they have learned relates to their desired career outcomes.</p>
+]]>
+</mastersdegreerequirementstext>
+<programoutcomestext name="Program Outcomes">
+<![CDATA[
+<div class="Qr7Oae" role="listitem">
+<div class="OxAavc NVbRL" data-item-id="336380863" jsaction="sPvj8e:e4JwSe,Dlbleb;O22p3e:e4JwSe,F0zejc;" jscontroller="rDGJeb" jsname="ibnC6b">
+<div class="Ih4Dzb">
+<h4 class="q4tvle JqSWld yqQS1">MaCSS has the following goals and outcomes:</h4>
+<ul>
+	<li class="q4tvle JqSWld yqQS1">Integrate research theories, methods, and empirical findings in the social sciences with statistical training and computational tools.</li>
+	<li class="q4tvle JqSWld yqQS1">Create a population of graduates who can successfully navigate the uneven terrain between data, methods, and interpretation of results.</li>
+	<li class="q4tvle JqSWld yqQS1">Bring together students from diverse socioeconomic and ethno-racial groups, as well as various gender categories, and create a pathway into interesting and well-compensated data-analyst careers that will help diversify the data-analytics workforce.</li>
+	<li class="q4tvle JqSWld yqQS1">Bring attention to social issues like privacy, bias in input data (and therefore algorithmic outputs), fairness, and inclusivity.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="Qr7Oae" role="listitem">
+<div class="OxAavc NVbRL" data-item-id="1374164640" jsaction="sPvj8e:e4JwSe,Dlbleb;O22p3e:e4JwSe,F0zejc;" jscontroller="rDGJeb" jsname="ibnC6b">
+<div class="pYfr3c">
+<div class="prOLdf">
+<div class="g53bl">
+<div aria-describedby="i.desc.1374164640" aria-level="3" class="cTDvob D1wxyf RjsPE" role="heading"> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+]]>
+</programoutcomestext>
+<professionaldevelopmentactivitiestext name="Professional Development Activities">
+<![CDATA[
+<p>The MaCSS program makes career training and job placement a core part of the curriculum, not an afterthought. In addition to giving students the tools for better data analysis, we want to help them find the best place to use them. MaCSS graduates will be prepared for positions as data analysts with a healthy skepticism regarding data quality, along with a toolkit for working with imperfect data.</p>
+<p>To help prepare students for a successful job search, MaCSS students will benefit from:</p>
+<ul>
+	<li>Practical application of computing and statistics to social data throughout the curriculum</li>
+	<li>A capstone project where students analyze data from a sponsor organization to answer pressing questions;</li>
+	<li>Two career-development courses; and</li>
+	<li>One-on-one career advising to provide individual guidance and coaching throughout the job search, job application, and recruiting processes.</li>
+</ul>
+<h4>Professional Opportunities</h4>
+<p>Social data has great potential to improve the efficiency and quality of a wide range of services and products across many different industries as well as nonprofits and government agencies, making jobs that require a master’s degree in data and computational science in high demand. Job opportunities for data analysts are proliferating as data analytics spreads from the tech sector to agriculture, consumer services, finance, government, healthcare, manufacturing, nonprofits, retail trade, transportation, and wholesale trade. MaCSS graduates will be qualified for in-demand positions, including:</p>
+<ul>
+	<li>Data Analyst</li>
+	<li>Business Intelligence Specialist</li>
+	<li>Product Analysis Specialist</li>
+	<li>Client Services Analyst</li>
+	<li>UX/UI Researcher</li>
+	<li>Marketing Strategy Specialist</li>
+	<li>Sales Analysis Specialist</li>
+</ul>
+]]>
+</professionaldevelopmentactivitiestext>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

@@ -1,0 +1,567 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Information and Data Science: MIDS</title>
+
+
+<text>
+<![CDATA[  
+<xml/>
+  
+]]>
+</text>
+<abouttheprogramtext name="About the Program">
+<![CDATA[
+<p><a href="https://datascience.berkeley.edu/form/" target="_blank">The <strong>Master of Information and Data Science (MIDS)</strong></a> is an online, part-time professional degree program that prepares students to work effectively with heterogeneous, real-world data and to extract insights from the data using the latest tools and analytical methods. The program emphasizes the importance of asking good research or business questions as well as the ethical and legal requirements of data privacy and security.</p>
+<p>Students attend weekly live (&quot;synchronous&quot;) sessions with classmates and instructors via an online platform as well as engaging with online (&quot;asynchronous&quot;) videos and assignments on their own time. </p>
+<p>The curriculum includes research design and applications for data and analysis, statistics for data science, data engineering, applied machine learning, data visualization, natural language processing, and data ethics. MIDS features a project-based approach to learning and encourages the pragmatic application of a variety of different tools and methods to solve complex problems.</p>
+<p>Graduates of the program will be able to:</p>
+<ul>
+	<li>Imagine new and valuable uses for large datasets;</li>
+	<li>Retrieve, organize, combine, clean, and store data from multiple sources;</li>
+	<li>Apply appropriate data mining, statistical analysis, and machine learning techniques to detect patterns and make predictions;</li>
+	<li>Design visualizations and effectively communicate findings; and</li>
+	<li>Understand the ethical and legal requirements of data privacy and security.</li>
+</ul>
+<p><span>The I School also offers a master's in </span><a href="https://guide.berkeley.edu/2024-25/graduate/degree-programs/information-management-systems/">Information Management and Systems (MIMS)</a><span>, a master's in </span><a href="http://guide.berkeley.edu/graduate/degree-programs/information-cybersecurity/">Information and Cybersecurity (MICS)</a><span>, and a </span><a href="http://guide.berkeley.edu/graduate/degree-programs/information-management-systems-phd/">Ph.D in Information Science.</a></p>
+]]>
+</abouttheprogramtext>
+<admissionstext name="Admissions">
+<![CDATA[
+<h3>Admission to the University</h3>
+ <h3><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Applying for Graduate Admission</span></h3> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Thank you for considering UC Berkeley for graduate study! UC Berkeley offers more than 120 graduate programs representing the breadth and depth of interdisciplinary scholarship. The <a href="https://grad.berkeley.edu/admissions/choosing-your-program/list/">Graduate Division hosts a complete list</a> of graduate academic programs, departments, degrees offered, and application deadlines can be found on the </span>Graduate Division website.</p> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Prospective students must submit an online application to be considered for admission, in addition to any supplemental materials specific to the program for which they are applying. The online application and steps to take to apply can be found on the </span><a href="https://grad.berkeley.edu/admissions/steps-to-apply/">Graduate Division website</a>.</p> <h3><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Admission Requirements</span></h3> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">The minimum graduate admission requirements are:</span></p> <ol> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">A bachelor’s degree or recognized equivalent from an accredited institution;</span></p> 	</li> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">A satisfactory scholastic average, usually a minimum grade-point average (GPA) of 3.0 (B) on a 4.0 scale; and</span></p> 	</li> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Enough undergraduate training to do graduate work in your chosen field.</span></p> 	</li> </ol> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">For a list of requirements to complete your graduate application, please see the </span><a href="https://grad.berkeley.edu/admissions/steps-to-apply/requirements/#">Graduate Division’s Admissions Requirements page</a>. It is also important to check with the program or department of interest, as they may have additional requirements specific to their program of study and degree. Department contact information can be found <a href="https://guide.berkeley.edu/2024-25/graduate/degree-programs/">here</a>.</p> <h3>Where to apply?</h3> <p><span id="docs-internal-guid-8bf82ab4-7fff-874b-aaba-069d2c6bbb54">Visit the Berkeley Graduate Division </span><a href="http://grad.berkeley.edu/admissions/apply/">application page</a>.</p>
+<h3>Admission to the Program</h3>
+<p>Applications are evaluated holistically on a combination of prior academic performance, work experience, essays, letters of recommendation, and goals that are a good fit for the program.</p>
+<p>The UC Berkeley School of Information seeks students with the academic abilities to meet the demands of a rigorous graduate program.</p>
+<p>To be eligible to apply to the <strong>Master of Information and Data Science</strong> program, applicants must meet the following requirements:</p>
+<ul>
+	<li>A bachelor’s degree or its recognized equivalent from an accredited institution.</li>
+	<li>Superior scholastic record, normally well above a 3.0 GPA.</li>
+	<li><span>A high level of quantitative ability as conveyed by significant work experience that demonstrates your quantitative abilities and/or academic coursework that demonstrates quantitative aptitude</span></li>
+	<li>A high level of analytical reasoning ability and a problem-solving mindset as demonstrated in academic and/or professional performance.</li>
+	<li>A working knowledge of fundamental concepts including: data structures, algorithms and analysis of algorithms, and linear algebra.</li>
+	<li>Proficiency in programming languages, such as Python or Java, demonstrated by prior work experience or advanced coursework. Applicants who lack this experience in their academic or work background but meet all other admission requirements will be required to take the Introduction to Data Science Programming course in their first term.</li>
+	<li>The ability to communicate effectively, as demonstrated by academic performance, professional experience, and/or strong essays that demonstrate effective communication skills.</li>
+	<li><strong>Not Required</strong>: <a href="http://www.princetonreview.com/mids/" target="_blank">Official Graduate Record Examination (GRE)</a> General Test or <a href="http://www.princetonreview.com/mids/" target="_blank">Graduate Management Admission Test (GMAT)</a> scores. As of Fall 2020, we have eliminated the GRE/GMAT requirement. We recommend you put your time and effort towards the required application materials.</li>
+	<li><a href="http://www.toefl.org/" target="_blank">Official Test of English as a Foreign Language (TOEFL)</a> scores for applicants whose academic work has been in a country other than the US, UK, Australia, or English-speaking Canada.</li>
+</ul>
+<p><span style="font-size:1em">For more information and application instructions, prospective MIDS students should visit the</span><a href="http://datascience.berkeley.edu/admissions/admissions-overview/" style="font-size: 1em;" target="_blank"> datascience@berkeley Admissions Overview</a><span style="font-size:1em">.</span></p>
+]]>
+</admissionstext>
+<mastersdegreerequirementstext name="Master's Degree Requirements (MIDS)">
+<![CDATA[
+<h3>Unit Requirements</h3>
+<p class="Normal1"><span class="s1">The <a href="http://datascience.berkeley.edu/academics/academics-overview/" target="_blank"><span class="s2">Master of Information and Data Science</span></a> is designed to be completed in 20 months, but other options are available to complete the program. You will complete 27 units of course work over an average of five terms, taking a maximum of 9 units each term.</span><span class="s1"> Courses are divided into foundation courses (15 units), advanced courses (9 units), and a synthetic capstone (3 units). Students also complete an Immersion Program.</span></p>
+<p class="Normal1"><strong style="color:rgb(35, 31, 32); font-family:freight-micro-pro,serif; font-size:1.6em; font-weight:700">Curriculum</strong></p>
+<table class="sc_courselist" width="100%">
+<caption class="hidden noscript">Course List</caption>
+<colgroup><col class="codecol"/><col class="titlecol"/><col align="char" char="." class="hourscol"/></colgroup><thead><tr class="hidden noscript"><th scope="col">Code</th><th scope="col">Title</th><th scope="col" class="hourscol">Units</th></tr></thead><tbody><tr class="even areaheader  firstrow"><td colspan="2"><span class="courselistcomment areaheader ">Foundation Courses</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 200">DATASCI 200</span></td><td>Introduction to Data Science Programming</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 201">DATASCI 201</span></td><td>Research Design and Applications for Data and Analysis</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 203">DATASCI 203</span></td><td>Statistics for Data Science</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span></td><td>Fundamentals of Data Engineering</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span></td><td>Applied Machine Learning</td><td class="hourscol">3</td></tr>
+<tr class="even areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Advanced Courses</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 209">DATASCI 209</span></td><td>Data Visualization</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 221">DATASCI 221</span></td><td>Modern Artificial Intelligence (AI) Strategy and Applications</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 231">DATASCI 231</span></td><td>Behind the Data: Humans and Values</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 233">DATASCI 233</span></td><td>Privacy Engineering</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 241">DATASCI 241</span></td><td>Experiments and Causal Inference</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 255">DATASCI 255</span></td><td>Machine Learning Systems Engineering</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 261">DATASCI 261</span></td><td>Machine Learning at Scale</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 266">DATASCI 266</span></td><td>Natural Language Processing with Deep Learning</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 267">DATASCI 267</span></td><td>Fundamentals of Generative Artificial Intelligence (AI)</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 271">DATASCI 271</span></td><td>Statistical Methods for Discrete Response, Time Series, and Panel Data</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 281">DATASCI 281</span></td><td>Computer Vision</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 290">DATASCI 290</span></td><td>Special Topics</td><td class="hourscol">3</td></tr>
+<tr class="odd areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Capstone Course</span></td><td class="hourscol"/></tr>
+<tr class="even lastrow"><td class="codecol"><span class="code_bubble" data-code-bubble="DATASCI 210">DATASCI 210</span></td><td>Capstone</td><td class="hourscol">3</td></tr>
+</tbody></table>
+
+<h3 class="Normal1CxSpMiddle">Immersion</h3>
+<p class="Normal1CxSpMiddle"><span class="s1">The Immersion Program provides MIDS students with the opportunity to meet <span class="s2">faculty</span> and peers in person. Students have the opportunity to gain on-the-ground perspectives from faculty and industry leaders, meet with data science professionals, and soak up more of the School of Information (I School) culture. Offered three times a year, each two- to three-day immersion will be custom-crafted to deliver additional learning, networking, and community-building opportunities.</span></p>
+<p class="Normal1CxSpMiddle"><span class="s1">Please refer to the <a href="http://datascience.berkeley.edu/academics/curriculum/" target="_blank">datascience@berkeley website</a><span class="s2"> for more information.</span></span></p>
+]]>
+</mastersdegreerequirementstext>
+<coursestext name="Courses">
+<![CDATA[
+<h3>Please note: DATASCI courses are only available for Information and Data Science (MIDS) students.</h3>
+<h3>Information and Data Science</h3>
+<div id="sc_sccoursedescs">
+<div class="coursedescs_toggleAll notinpdf"><button class="btn_expandAll">Expand all course descriptions [+]</button><button class="btn_collapseAll">Collapse all course descriptions [-]</button></div>
+<div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci200" data-toggle="#cb_datasci200">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 200</span> 
+<span class="title">Introduction to Data Science Programming</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci200">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This fast-paced course gives students fundamental Python knowledge necessary for advanced work in data science. Students gain frequent practice writing code, building to advanced skills focused on data science applications. We introduce a range of Python objects and control structures, then build on these with classes on object-oriented programming. A major programming project reinforces these concepts, giving students insight into how a large</span><span class="deschide"> piece of software is built and experience managing a full-cycle development project. The last section covers two popular Python packages for data analysis, Numpy and Pandas, and includes an exploratory data analysis.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Introduction to Data Science Programming:</span> Read More [+]</a>
+</p>
+<div id="65" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Be able to design, reason about, and implement algorithms for solving computational problems.<br/>
+Be able to generate an exploratory analysis of a data set using Python.<br/>
+Be able to navigate a file system, manipulate files, and execute programs using a command line interface.<br/>
+Be able to test and effectively debug programs.<br/>
+Be fluent in Python syntax and familiar with foundational Python object types.<br/>
+Be prepared for further programming challenges in more advanced data science courses.<br/>
+Know how to read, manipulate, describe, and visualize data using the Numpy and Pandas packages.<br/>
+Know how to use Python to extract data from different type of files and other sources.<br/>
+Understand how to manage different versions of a project using Git and how to collaborate with others using Github.<br/>
+Understand the principles of functional programming.<br/>
+Understand the principles of object-oriented design and the process by which large pieces of software are developed.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W200</p></div>
+<p><a href="" class="btn-readless"><span>Introduction to Data Science Programming:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci201" data-toggle="#cb_datasci201">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 201</span> 
+<span class="title">Research Design and Applications for Data and Analysis</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci201">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course introduces students to the data sciences landscape, focusing on learning how to apply data science techniques to uncover, enrich, and answer the questions you will encounter and originate in the industry. After an introduction to data science and an overview of the course, students will explore decision-making in organizations and big data's emerging role in guiding tactical and strategic decisions. Lectures, readings, discussions</span><span class="deschide">, and assignments will teach how to apply disciplined, creative methods to ask better questions, gather data, interpret results, and convey findings to various audiences in ways that change minds and behaviors.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Research Design and Applications for Data and Analysis:</span> Read More [+]</a>
+</p>
+<div id="464" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Design a data science project that follows best-practice research design principles.<br/>
+<br/>
+Design effective research questions that lead to actionable insight and strategic decisions.<br/>
+<br/>
+Develop a strategy to communicate data-driven insight.<br/>
+<br/>
+Develop data collection methods for specific outcomes.<br/>
+<br/>
+Evaluate risks in data science projects related to scientific validity, stakeholder expectations, and law and ethics.<br/>
+<br/>
+Justify an analytical approach to inform efficient and effective decision-making.<br/>
+<br/>
+Justify the role and importance of data science in organizations.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W201</p></div>
+<p><a href="" class="btn-readless"><span>Research Design and Applications for Data and Analysis:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci203" data-toggle="#cb_datasci203">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 203</span> 
+<span class="title">Statistics for Data Science</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci203">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course provides students with a foundational understanding of classical statistics within the broader context of data science. Topics include exploratory analysis and descriptive statistics, probability theory and the foundations of statistical modeling, estimators, hypothesis testing, and classical linear regression. Causal inference and reproducibility issues are treated briefly. Students will learn to apply the most common statistical</span><span class="deschide"> procedures correctly, checking assumptions and responding appropriately when they appear violated; to evaluate the design of a study and how the variables being measured relate to research questions; and to analyze real-world data using the open-source language R.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Statistics for Data Science:</span> Read More [+]</a>
+</p>
+<div id="810" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. Intermediate competency in calculus is required. A college-level linear algebra course is recommended</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W203</p></div>
+<p><a href="" class="btn-readless"><span>Statistics for Data Science:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci205" data-toggle="#cb_datasci205">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 205</span> 
+<span class="title">Fundamentals of Data Engineering</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci205">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+Storing, managing, and processing datasets are foundational processes in data science. This course introduces the fundamental knowledge and skills of data engineering that are required to be effective as a data scientist. This course focuses on the basics of data pipelines, data pipeline flows and associated business use cases, and how organizations derive value from data and data engineering. As these fundamentals of data engineering are introduced</span><span class="deschide">, learners will interact with data and data processes at various stages in the pipeline, understand key data engineering tools and platforms, and use and connect critical technologies through which one can construct storage and processing architectures that underpin data science applications.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Fundamentals of Data Engineering:</span> Read More [+]</a>
+</p>
+<div id="894" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. Intermediate competency in Python, C, or Java, and competency in Linux, GitHub, and relevant Python libraries. Knowledge of database management including SQL is recommended but not required</p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W205 after completing <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span>. A deficient grade in DATASCI W205 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W205</p></div>
+<p><a href="" class="btn-readless"><span>Fundamentals of Data Engineering:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci207" data-toggle="#cb_datasci207">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 207</span> 
+<span class="title">Applied Machine Learning</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci207">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+Machine learning is a rapidly growing field at the intersection of computer science and statistics concerned with finding patterns in data. It is responsible for tremendous advances in technology, from personalized product recommendations to speech recognition in cell phones. This course provides a broad introduction to the key ideas in machine learning. The emphasis will be on intuition and practical examples rather than theoretical results</span><span class="deschide">, though some experience with probability, statistics, and linear algebra will be important. Course must be taken for a letter grade to fulfill degree requirements.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Applied Machine Learning:</span> Read More [+]</a>
+</p>
+<div id="980" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 201">DATASCI 201</span> and <span class="code_bubble" data-code-bubble="DATASCI 203">DATASCI 203</span>. Intermediate competency in Python, C, or Java, and competency in Linux, GitHub, and relevant Python libraries. Linear algebra is recommended</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W207</p></div>
+<p><a href="" class="btn-readless"><span>Applied Machine Learning:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci209" data-toggle="#cb_datasci209">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 209</span> 
+<span class="title">Data Visualization</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci209">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+Visualization enhances exploratory analysis as well as efficient communication of data results. This course focuses on the design of visual representations of data in order to discover patterns, answer questions, convey findings, drive decisions, and provide persuasive evidence. The goal is to give you the practical knowledge you need to create effective tools for both exploring and explaining your data. Exercises throughout the course provide</span><span class="deschide"> a hands-on experience using relevant programming libraries and software tools to apply research and design concepts learned.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Data Visualization:</span> Read More [+]</a>
+</p>
+<div id="46" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Analyze data using exploratory visualization.  <br/>
+Build commonly requested types of visualizations as well as more advanced visualizations using ground-up customization.<br/>
+Constructively critique existing visualizations, identifying issues of integrity as well as excellence.<br/>
+Create useful, performant visualizations from real-world data sources, including large and complex datasets. <br/>
+Design aesthetically pleasing static and interactive visualizations with perceptually appropriate forms and encodings.<br/>
+Improve your own work through usability testing and iteration, with attention to context.<br/>
+Select appropriate tools for building visualizations, and gain skills to evaluate new tools.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 200">DATASCI 200</span>. Intermediate competency in Python, C, or Java, and competency in Linux, GitHub, and relevant Python libraries. Recommended: experience with HTML, CSS, and JavaScript, or ability to learn new programming languages quickly. If Python is the only programming language you know, you will probably benefit from learning the basics of web development with JavaScript in advance</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W209</p></div>
+<p><a href="" class="btn-readless"><span>Data Visualization:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci210" data-toggle="#cb_datasci210">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 210</span> 
+<span class="title">Capstone</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci210">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+The capstone course will cement skills learned throughout the MIDS program – both core data science skills and “soft skills” like problem-solving, communication, influencing, and management – preparing students for success in the field. The centerpiece is a semester-long group project in which teams of students propose and select project ideas, conduct and communicate their work, receive and provide feedback (in informal group discussions as</span><span class="deschide"> well as formal class presentations), and deliver compelling presentations along with a Web-based final deliverable. Includes relevant readings, case discussions, and real-world examples and perspectives from panel discussions with leading data science experts and industry practitioners.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Capstone:</span> Read More [+]</a>
+</p>
+<div id="889" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 200">DATASCI 200</span>, <span class="code_bubble" data-code-bubble="DATASCI 201">DATASCI 201</span>, <span class="code_bubble" data-code-bubble="DATASCI 203">DATASCI 203</span>, <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span>, and <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span>. Must be taken in final term of the MIDS program</p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W210 after completing <span class="code_bubble" data-code-bubble="DATASCI 210">DATASCI 210</span>. A deficient grade in DATASCI W210 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 210">DATASCI 210</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W210</p></div>
+<p><a href="" class="btn-readless"><span>Capstone:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci221" data-toggle="#cb_datasci221">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 221</span> 
+<span class="title">Modern Artificial Intelligence (AI) Strategy and Applications</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci221">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This is a multidisciplinary graduate course that synthesizes data management, data economy, and machine learning &amp; AI strategy and research, product innovation, business and enterprise technology strategy, industry analysis, organizational decision-making and data-driven leadership into one course offering. The course provides strategic thinking tools, analytical frameworks, and real-world case examples to help students explore and investigate</span><span class="deschide"> modern data applications and opportunities in multiple domains and industries. Students are required to participate in weekly sessions and write response pieces as well as a final paper and presentation evaluating one defining application or emerging technology in machine learning/AI end-to-end.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Modern Artificial Intelligence (AI) Strategy and Applications:</span> Read More [+]</a>
+</p>
+<div id="594" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Anticipate the opportunities and problems likely to be encountered in building and working with any given data application as business and technology requirements as well as secular trends evolve.<br/>
+<br/>
+Create a strategic business case for a new or emerging data application or data science / machine learning use case.<br/>
+<br/>
+Develop strategic and business thinking in various data science domains.<br/>
+<br/>
+Evaluate data science applications and opportunities across a number of situations and domains.<br/>
+<br/>
+Learn a set of qualitative models and analytical frameworks to evaluate any modern data application and emerging trends in machine learning and AI.<br/>
+<br/>
+Understand “modern data stacks” and how to manage and use data as an asset in an organization for responsible decision making.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span> and <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span>. Students can take <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span> concurrently with <span class="code_bubble" data-code-bubble="DATASCI 221">DATASCI 221</span>; students may not drop <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span> and remain in <span class="code_bubble" data-code-bubble="DATASCI 221">DATASCI 221</span>. Students can take <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span> concurrently with <span class="code_bubble" data-code-bubble="DATASCI 221">DATASCI 221</span>; students may not drop <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span> and remain in <span class="code_bubble" data-code-bubble="DATASCI 221">DATASCI 221</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Modern Artificial Intelligence (AI) Strategy and Applications:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci231" data-toggle="#cb_datasci231">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 231</span> 
+<span class="title">Behind the Data: Humans and Values</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci231">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+Intro to the legal, policy, and ethical implications of data, including privacy, surveillance, security, classification, discrimination, decisional-autonomy, and duties to warn or act. Examines legal, policy, and ethical issues throughout the full data-science life cycle — collection, storage, processing, analysis, and use — with case studies from criminal justice, national security, health, marketing, politics, education, employment, athletics</span><span class="deschide">, and development. Includes legal and policy constraints and considerations for specific domains and data-types, collection methods, and institutions; technical, legal, and market approaches to mitigating and managing concerns; and the strengths and benefits of competing and complementary approaches.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Behind the Data: Humans and Values:</span> Read More [+]</a>
+</p>
+<div id="477" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W231</p></div>
+<p><a href="" class="btn-readless"><span>Behind the Data: Humans and Values:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci233" data-toggle="#cb_datasci233">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 233</span> 
+<span class="title">Privacy Engineering</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci233">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025, Fall 2024, Spring 2024<br/>
+This course surveys privacy mechanisms applicable to systems engineering, with a particular focus on the inference threat arising due to advancements in artificial intelligence and machine learning. We will briefly discuss the history of privacy and compare two major examples of general legal frameworks for privacy from the United States and the European Union. We then survey three design frameworks of privacy that may be used to guide the</span><span class="deschide"> design of privacy-aware information systems. Finally, we survey threat-specific technical privacy frameworks and discuss their applicability in different settings, including statistical privacy with randomized responses, anonymization techniques, semantic privacy models, and technical privacy mechanisms.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Privacy Engineering:</span> Read More [+]</a>
+</p>
+<div id="43" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only</p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W233 after completing <span class="code_bubble" data-code-bubble="DATASCI 233">DATASCI 233</span>. A deficient grade in DATASCI W233 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 233">DATASCI 233</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W233</p></div>
+<p><a href="" class="btn-readless"><span>Privacy Engineering:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci241" data-toggle="#cb_datasci241">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 241</span> 
+<span class="title">Experiments and Causal Inference</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci241">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course introduces students to experimentation in the social sciences. This topic has<br/>
+increased considerably in importance since 1995, as researchers have learned to think<br/>
+creatively about how to generate data in more scientific ways, and developments in information<br/>
+technology have facilitated the development of better data gathering. Key to this area of inquiry is<br/>
+the insight that correlation does not necessarily imply</span><span class="deschide"> causality. In this course, we learn how to<br/>
+use experiments to establish causal effects and how to be appropriately skeptical of findings<br/>
+from observational data.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Experiments and Causal Inference:</span> Read More [+]</a>
+</p>
+<div id="830" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 201">DATASCI 201</span> and <span class="code_bubble" data-code-bubble="DATASCI 203">DATASCI 203</span></p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W241 after completing <span class="code_bubble" data-code-bubble="DATASCI 241">DATASCI 241</span>. A deficient grade in DATASCI W241 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 241">DATASCI 241</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W241</p></div>
+<p><a href="" class="btn-readless"><span>Experiments and Causal Inference:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci255" data-toggle="#cb_datasci255">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 255</span> 
+<span class="title">Machine Learning Systems Engineering</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci255">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course provides learners hands-on data management and systems engineering experience using containers, cloud, and Kubernetes ecosystems based on current industry practice. The course will be project-based with an emphasis on how production systems are used at leading technology-focused companies and organizations. During the course, learners will build a body of knowledge around data management, architectural design, developing batch and</span><span class="deschide"> streaming data pipelines, scheduling, and security around data including access management and auditability. We’ll also cover how these tools are changing the technology landscape.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Machine Learning Systems Engineering:</span> Read More [+]</a>
+</p>
+<div id="368" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Construct, measure, and identify metrics relating to performance of a system in order to optimize costs and latency of serving inferences for machine learning models.<br/>
+<br/>
+Demonstrate understanding of Kubernetes for management of machine learning models.<br/>
+<br/>
+Describe the difference between a monolithic and microservice architecture, assess and select appropriate use cases for each.<br/>
+<br/>
+Describe the differences between a development and production system particularly for Machine Learning where the boundaries are blurry.<br/>
+<br/>
+Know when to leverage a cache for serving machine learning models to reduce load on production systems.<br/>
+<br/>
+Understand continuous integration and continuous delivery (CI/CD) pipeline for automated code deployment, particularly for ML models.<br/>
+<br/>
+Understand how stateful systems add complexities to systems engineering.<br/>
+Understand how to serve machine learning models over an API in real-time.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span> and <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span>. We assume you are familiar with generating predictions from a trained machine learning model. Familiarity with command line (Bash), Python, and Git. We assume you have a working knowledge of SSH, Ports, and familiarity with networking concepts such as DNS</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Machine Learning Systems Engineering:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci261" data-toggle="#cb_datasci261">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 261</span> 
+<span class="title">Machine Learning at Scale</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci261">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course teaches the underlying principles required to develop scalable machine learning pipelines for structured and unstructured data at the petabyte scale. Students will gain hands-on experience in Apache Hadoop and Apache Spark.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Machine Learning at Scale:</span> Read More [+]</a>
+</p>
+<div id="293" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 205">DATASCI 205</span> and <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span>. Intermediate programming skills in an object-oriented language (e.g., Python)</p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W261 after completing <span class="code_bubble" data-code-bubble="DATASCI 261">DATASCI 261</span>. A deficient grade in DATASCI W261 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 261">DATASCI 261</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W261</p></div>
+<p><a href="" class="btn-readless"><span>Machine Learning at Scale:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci266" data-toggle="#cb_datasci266">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 266</span> 
+<span class="title">Natural Language Processing with Deep Learning</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci266">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+Understanding language is fundamental to human interaction. Our brains have evolved language-specific circuitry that helps us learn it very quickly; however, this also means that we have great difficulty explaining how exactly meaning arises from sounds and symbols. This course is a broad introduction to linguistic phenomena and our attempts to analyze them with machine learning. We will cover a wide range of concepts with a focus on practical</span><span class="deschide"> applications such as information extraction, machine translation, sentiment analysis, and summarization.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Natural Language Processing with Deep Learning:</span> Read More [+]</a>
+</p>
+<div id="368" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span></p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W266 after completing <span class="code_bubble" data-code-bubble="DATASCI 266">DATASCI 266</span>. A deficient grade in DATASCI W266 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 266">DATASCI 266</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W266</p></div>
+<p><a href="" class="btn-readless"><span>Natural Language Processing with Deep Learning:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci267" data-toggle="#cb_datasci267">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 267</span> 
+<span class="title">Fundamentals of Generative Artificial Intelligence (AI)</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci267">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course focuses on the practical aspects of LLMs to enable students to be effective and responsible users of generative AI technologies. The course has three parts. Introduction section covers the historical aspects, key technical ideas and learnings all the way to Transformer architectures and various LLM training aspects. The Practical Aspects and Techniques section, students learn how to train, deploy, and use LLMs; and discuss core</span><span class="deschide"> concepts like prompt tuning, quantization, and parameter efficient fine-tuning, and explore use case patterns. Finally, a discussion of challenges &amp; opportunities offered by Generative AI, which includes highlighting critical issues like bias and inclusivity, fake information, safety, and some IP issue</span><br/>
+
+ <a href="" class="btn-readmore"><span>Fundamentals of Generative Artificial Intelligence (AI):</span> Read More [+]</a>
+</p>
+<div id="400" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Appreciate the history of the path towards Large Language Models (LLMs) and Generative AI approaches.<br/>
+Be able to understand key use case patterns of Generative AI approaches and know how to think about incorporating them into applications.<br/>
+Become aware of critical issues such as bias, inclusivity problems, hallucinations, and IP questions<br/>
+Become conversant in PyTorch and key neural net coding strategies.<br/>
+Know how to approach improving the results obtained from LLMs through prompt-tuning, instruction-based fine-tuning, and Reinforcement Learning with Human Feedback.<br/>
+Understand the foundations of LLMs, how they are trained, and how to deploy and use them, for and beyond text-focused problems.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span>. Students need to know what gradient descent is. Simple linear classifiers and softmax are reviewed in the course at a high level, but students should have at least heard of these terms. Linear algebra required, which is used for vector representations and deep learning in the course. Intermediate competency in Python required. Experience in PyTorch recommended</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Fundamentals of Generative Artificial Intelligence (AI):</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci271" data-toggle="#cb_datasci271">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 271</span> 
+<span class="title">Statistical Methods for Discrete Response, Time Series, and Panel Data</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci271">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+A continuation of <span class="code_bubble" data-code-bubble="DATASCI 203">DATASCI 203</span>, this course trains data science students to apply more advanced methods from regression analysis and time series models. Central topics include linear regression, causal inference, identification strategies, and a wide-range of time series models that are frequently used by industry professionals. Throughout the course, we emphasize choosing, applying, and implementing statistical techniques to capture key patterns</span><span class="deschide"> and generate insight from data. Students who successfully complete this course will be able to distinguish between appropriate and inappropriate techniques given the problem under consideration, the data available, and the given timeframe.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Statistical Methods for Discrete Response, Time Series, and Panel Data:</span> Read More [+]</a>
+</p>
+<div id="846" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 203">DATASCI 203</span> taken in Fall 2016 or later and completed with a grade of B+ or above. Strong familiarity with classical linear regression modeling; strong hands-on experience in R; working knowledge of calculus and linear algebra; familiarity with differential calculus, integral calculus and matrix notations</p><p><strong>Credit Restrictions:</strong> Students will receive no credit for DATASCI W271 after completing <span class="code_bubble" data-code-bubble="DATASCI 271">DATASCI 271</span>. A deficient grade in DATASCI W271 may be removed by taking <span class="code_bubble" data-code-bubble="DATASCI 271">DATASCI 271</span>.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p><p><strong>Formerly known as:</strong> Data Science W271</p></div>
+<p><a href="" class="btn-readless"><span>Statistical Methods for Discrete Response, Time Series, and Panel Data:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci281" data-toggle="#cb_datasci281">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 281</span> 
+<span class="title">Computer Vision</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci281">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025, Spring 2025, Fall 2024<br/>
+This course introduces the theoretical and practical aspects of computer vision, covering both classical and state of the art deep-learning based approaches. This course covers everything from the basics of the image formation process in digital cameras and biological systems, through a mathematical and practical treatment of basic image processing, space/frequency representations, classical computer vision techniques for making 3-D measurements</span><span class="deschide"> from images, and modern deep-learning based techniques for image classification and recognition.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Computer Vision:</span> Read More [+]</a>
+</p>
+<div id="182" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Be able to read and understand research papers in the computer-vision literature.<br/>
+<br/>
+Build computer vision systems to solve real-world problems.<br/>
+<br/>
+Properly formulate problems with the appropriate mathematical and computational tools.<br/>
+<br/>
+Understand the building blocks of classical computer vision techniques.<br/>
+Understand the building blocks of modern computer vision techniques (primarily artificial neural networks).<br/>
+<br/>
+Understand the process by which images are formed and represented.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only. <span class="code_bubble" data-code-bubble="DATASCI 207">DATASCI 207</span>. We assume you are familiar with machine learning techniques. You should also be comfortable with linear algebra, which we'll use for vector representations and when we discuss deep learning. Intermediate programming skills in an object-oriented language (e.g., Python). This course will use Python for all examples, exercises, and assignments</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Computer Vision:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_datasci290" data-toggle="#cb_datasci290">
+<h3 class="courseblocktitle">
+<span class="code">DATASCI 290</span> 
+<span class="title">Special Topics</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_datasci290">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Summer 2024, Spring 2024, Fall 2023<br/>
+Specific topics, may vary from section to section, year to year.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Special Topics:</span> Read More [+]</a>
+</p>
+<div id="831" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> MIDS students only</p><p><strong>Repeat rules:</strong> Course may be repeated for credit when topic changes. Students may enroll in multiple sections of this course within the same semester.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 14 weeks - 3 hours of lecture per week</p><p><strong>Summer:</strong> 14 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for fourteen weeks. Three hours of lecture per week for fourteen weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Data Science/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Special Topics:</span> Read Less [-] </a></p></div>
+</div>
+</div></div>
+]]>
+</coursestext>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

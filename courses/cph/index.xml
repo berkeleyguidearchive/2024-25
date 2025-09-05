@@ -1,0 +1,133 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Computational Precision Health (CPH)</title>
+
+
+<text>
+<![CDATA[  
+<h3><strong>Courses</strong></h3>
+<div id="sc_sccoursedescs">
+<div class="coursedescs_toggleAll notinpdf"><button class="btn_expandAll">Expand all course descriptions [+]</button><button class="btn_collapseAll">Collapse all course descriptions [-]</button></div>
+<div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cphc100" data-toggle="#cb_cphc100">
+<h3 class="courseblocktitle">
+<span class="code">CPH C100</span> 
+<span class="title">Foundations for Computational Precision Health</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cphc100">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025<br/>
+Students will build expertise in developing machine-learning tools to address challenges in health care. The course emphasizes both “how to formulate useful computational health problems”, and “how to develop computational solutions”. On the health side, we’ll get clinical guest lectures exploring challenges across diverse areas of healthcare (e.g., cardiology, cancer, primary care). On the computational side, the course will cover machine learning and deep learning</span><span class="deschide"> foundations, state-of-the-art neural networks, and then advanced research topics. The course will emphasize rigorous evaluation, algorithmic bias, deployment, and auditing. The class will culminate in an open-ended final project, integrating skills learned in the course.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Foundations for Computational Precision Health:</span> Read More [+]</a>
+</p>
+<div id="754" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> Articulate the key challenges in diverse areas of healthcare, including cancer, cardiology, and emergency care.<br/>Develop machine learning methods to leverage, text, images, volumes and time-series data<br/>Formulate precise computational research questions to improve healthcare.<br/>Understand and perform clinically-informed evaluation analyses of predictive ML tools<br/>Understand the role of the various information modalities (e.g., radiology, pathology, labs) in health care. This means understanding why the various modalities are acquired, what they physically capture, and what decisions they enable.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Data C100 and Data C140</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 2 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Two hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Precision Health/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p><p><strong>Instructors:</strong> Yala, Chen</p><p><strong>Also listed as:</strong> DATA C146</p></div>
+<p><a href="" class="btn-readless"><span>Foundations for Computational Precision Health:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cph215" data-toggle="#cb_cph215">
+<h3 class="courseblocktitle">
+<span class="code">CPH 215</span> 
+<span class="title">Lab Rotation</span> 
+<span class="hours">1 - 8 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cph215">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025, Spring 2025, Fall 2024<br/>
+For first-year CPH graduate students, this course will provide an introduction to experimental methods and research approaches in the different areas of Computational Precision Health. Ten week laboratory rotations spread out over the fall and spring semesters (summer will be on a needed basis). Research is conducted under the direction of an individual faculty member.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Lab Rotation:</span> Read More [+]</a>
+</p>
+<div id="59" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> Student will be able to identify an appropriate lab setting for conducting their dissertation research.<br/>Students will be able to apply one or more computational or analytic methods to specified problems.<br/>
+<br/>Students will be able to identify and define a real-world problem in computational terms.<br/>
+<br/>Students will review, evaluate, and select appropriate computational or analytic methods for specified problems.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Instructor permission required</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 10 weeks - 5-26 hours of laboratory per week</p><p><strong>Summer:</strong> 10 weeks - 2-21 hours of laboratory per week</p><!--<p class=""><strong>Additional Format:</strong> Five to twenty six hours of laboratory per week for 10 weeks. Two to twenty one hours of laboratory per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Precision Health/Graduate</p><p><strong>Grading:</strong> Offered for satisfactory/unsatisfactory grade only. </p></div>
+<p><a href="" class="btn-readless"><span>Lab Rotation:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cph270" data-toggle="#cb_cph270">
+<h3 class="courseblocktitle">
+<span class="code">CPH 270</span> 
+<span class="title">Computational Precision Health Seminar</span> 
+<span class="hours">2 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cph270">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Spring 2025, Fall 2024<br/>
+Computational precision health is a rapidly evolving field at the intersection of the computational (to include computer science, data science, and statistics) and the health sciences (clinical medicine, population health, clinical research). The seminar series will consist of a combination of journal club-style discussion of recent literature in Computational Precision Health, guest faculty speakers drawn from across the program’s faculty and</span><span class="deschide"> beyond, presentations by second-year students on work completed during lab rotations, and presentations by third-year students on “work in progress” on active dissertation research. Each cohort of PhD and DE students will have their own breakout sections to build community within that year.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Computational Precision Health Seminar:</span> Read More [+]</a>
+</p>
+<div id="920" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction. Students may enroll in multiple sections of this course within the same semester.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 10 weeks - 1 hour of lecture and 1 hour of discussion per week</p><!--<p class=""><strong>Additional Format:</strong> One hour of lecture and one hour of discussion per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Precision Health/Graduate</p><p><strong>Grading:</strong> Offered for satisfactory/unsatisfactory grade only. </p></div>
+<p><a href="" class="btn-readless"><span>Computational Precision Health Seminar:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cph290" data-toggle="#cb_cph290">
+<h3 class="courseblocktitle">
+<span class="code">CPH 290</span> 
+<span class="title">Special Topics in Computational Precision Health</span> 
+<span class="hours">2 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cph290">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2024<br/>
+Computational precision health (CPH) is a rapidly evolving field at the intersection of the computational (to include computer science, data science, and statistics) and the health sciences (clinical medicine, population health, clinical research). The advent of generative AI models has significantly boosted the rapid progress of CPH research, with new major contributions occurring within very short spans of time. Because this field is rapidly evolving, some of the</span><span class="deschide"> most exciting recent advancements could not be covered in traditional foundational courses and warrant a dedicated thematic lecture series. This course will involve a set of invited lectures by world-leading experts who made fundamental contributions in the fields of computation</span><br/>
+
+ <a href="" class="btn-readmore"><span>Special Topics in Computational Precision Health:</span> Read More [+]</a>
+</p>
+<div id="678" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> Familiarize students with the leading researchers in CPH; 3) complement student education in basic sciences with domain-specific research advances in areas relevant to CPH.<br/>Educate students on the most recent advances in the field of computational precision health.</p></div>
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 10 weeks - 2 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Two hours of lecture per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Precision Health/Graduate</p><p><strong>Grading:</strong> Offered for satisfactory/unsatisfactory grade only. </p></div>
+<p><a href="" class="btn-readless"><span>Special Topics in Computational Precision Health:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cph299" data-toggle="#cb_cph299">
+<h3 class="courseblocktitle">
+<span class="code">CPH 299</span> 
+<span class="title">Individual Research</span> 
+<span class="hours">1 - 12 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cph299">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025, Summer 2025 8 Week Session, Spring 2025<br/>
+Individual research under the supervision of a faculty member</span><br/>
+
+ <a href="" class="btn-readmore"><span>Individual Research:</span> Read More [+]</a>
+</p>
+<div id="789" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 0-0 hours of independent study per week</p><!--<p class=""><strong>Additional Format:</strong> Zero hour of independent study per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Precision Health/Graduate</p><p><strong>Grading:</strong> Offered for satisfactory/unsatisfactory grade only. </p></div>
+<p><a href="" class="btn-readless"><span>Individual Research:</span> Read Less [-] </a></p></div>
+</div>
+</div></div>
+  
+]]>
+</text>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

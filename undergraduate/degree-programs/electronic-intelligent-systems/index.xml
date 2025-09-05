@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Electronic Intelligent Systems</title>
+
+
+<text>
+<![CDATA[  
+<xml/>
+  
+]]>
+</text>
+<abouttheprogramtext name="About the Program">
+<![CDATA[
+<p><span id="m_2625291773727267667m_8076332781175326275gmail-docs-internal-guid-51cb4d95-cbd7-505e-7d3b-c863e210cf4a">The Electronic Intelligent Systems minor offers the opportunity to gain breadth, as well as depth, in the areas of electronic intelligent systems that connect to the physical and social world. The minor includes sub-areas, such as robotics, machine learning, and artificial intelligence, as well as electronic and electrical engineering. </span><span>Students learn computer programming, as well as computer engineering. EIS minors achieve an understanding of conceptual foundations and emerging applications over a broad range of electrical engineering, computer engineering, and computer science subjects.</span></p>
+]]>
+</abouttheprogramtext>
+<degreerequirementstext name="Minor Requirements">
+<![CDATA[
+<h4>General Guidelines</h4>
+<ol>
+	<li>​All minors must be declared no later than one semester before a student's Expected Graduation Term (EGT). If the semester before the EGT is fall or spring, the deadline is the last day of RRR week. If the semester before the EGT is summer, the deadline is the final Friday of summer sessions. To declare the minor, contact the EECS department advisor for information on requirements and the declaration process.</li>
+	<li>All courses taken to fulfill the minor requirements must be taken on a letter-graded basis.</li>
+	<li>All upper division courses taken to fulfill the minor must be completed with an overall GPA of 2.0 or above.</li>
+	<li>No more than one upper division course may be used simultaneously to fulfill requirements for a student’s major and minor programs.</li>
+	<li>Completion of the minor program must not delay a student’s graduation. </li>
+	<li>EECS and L&amp;S CS majors may not pursue an EIS minor.</li>
+	<li>All students must complete the EIS Minor Completion Form by the tenth week of their final semester.</li>
+</ol>
+<h4>Requirements</h4>
+<table class="sc_courselist" width="100%">
+<caption class="hidden noscript">Course List</caption>
+<colgroup><col class="codecol"/><col class="titlecol"/><col align="char" char="." class="hourscol"/></colgroup><thead><tr class="hidden noscript"><th scope="col">Code</th><th scope="col">Title</th><th scope="col" class="hourscol">Units</th></tr></thead><tbody><tr class="even areaheader  firstrow"><td colspan="2"><span class="courselistcomment areaheader ">Lower Division Requirements</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS 16A">EECS 16A</span></td><td>Foundations of Signals, Dynamical Systems, and Information Processing</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS 16B">EECS 16B</span></td><td>Introduction to Circuits &amp; Devices</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td colspan="2"><span class="courselistcomment">Select from one of the following:</span></td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 61A">COMPSCI 61A</span></td><td>The Structure and Interpretation of Computer Programs</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI C8">COMPSCI C8</span><br/><span style="margin-left:20px;" class="blockindent">&amp; <span class="code_bubble" data-code-bubble="COMPSCI C88C">C88C</span></span></td><td>Foundations of Data Science<br/><span style="margin-left:20px;" class="blockindent">and Computational Structures in Data Science</span></td><td class="hourscol">7</td></tr>
+<tr class="even areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Upper Division Requirements</span> <sup>1</sup></td><td class="hourscol"/></tr>
+<tr class="odd"><td colspan="2"><span class="courselistcomment">Select two from the following:</span></td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 105">EL ENG 105</span></td><td>Microelectronic Devices and Circuits</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS C106A">EECS C106A</span></td><td>Introduction to Robotics</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 117">EL ENG 117</span></td><td>Electromagnetic Fields and Waves</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 118">EL ENG 118</span></td><td>Introduction to Optical Engineering</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 120">EL ENG 120</span></td><td>Signals and Systems</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS 126">EECS 126</span></td><td>Probability and Random Processes</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS 127">EECS 127</span></td><td>Optimization Models in Engineering</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 130">EL ENG 130</span></td><td>Integrated-Circuit Devices</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 134">EL ENG 134</span></td><td>Fundamentals of Photovoltaic Devices</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 137A">EL ENG 137A</span></td><td>Introduction to Electric Power Systems</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 143">EL ENG 143</span></td><td>Microfabrication Technology</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EL ENG 147">EL ENG 147</span></td><td>Introduction to Microelectromechanical Systems (MEMS)</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS 149">EECS 149</span></td><td>Introduction to Embedded and Cyber Physical Systems</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="EECS 151">EECS 151</span></td><td>Introduction to Digital Design and Integrated Circuits</td><td class="hourscol">3</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 152">COMPSCI 152</span></td><td>Computer Architecture and Engineering</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 170">COMPSCI 170</span></td><td>Efficient Algorithms and Intractable Problems</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 188">COMPSCI 188</span></td><td>Introduction to Artificial Intelligence</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 189">COMPSCI 189</span></td><td>Introduction to Machine Learning</td><td class="hourscol">4</td></tr>
+<tr class="even"><td colspan="2"><span class="courselistcomment">Select one from the following:</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 61C">COMPSCI 61C</span></td><td>Great Ideas of Computer Architecture (Machine Structures)</td><td class="hourscol">4</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPSCI 70">COMPSCI 70</span></td><td>Discrete Mathematics and Probability Theory</td><td class="hourscol">4</td></tr>
+<tr class="odd lastrow"><td colspan="2"><span class="courselistcomment">OR any upper division EE or EECS course</span></td><td class="hourscol"/></tr>
+</tbody></table>
+
+<dl class="sc_footnotes" aria-label="Footnotes"><dt> <sup> 1 </sup> </dt><dd><p class="noindent"> All courses used for the minor must be at least 3 units.</p></dd></dl>
+]]>
+</degreerequirementstext>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

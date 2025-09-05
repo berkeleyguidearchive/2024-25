@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Comparative Biochemistry</title>
+
+
+<text>
+<![CDATA[  
+<xml/>
+  
+]]>
+</text>
+<abouttheprogramtext name="About the Program">
+<![CDATA[
+<p>The interdisciplinary Graduate Group in Comparative Biochemistry administers the PhD degree for students interested in a biochemical and molecular approach to problems in the biological sciences. Students work under the supervision of faculty from diverse disciplines including Molecular and Cell Biology; Nutritional Science and Toxicology; Plant and Microbial Biology; Chemistry; Chemical Engineering; Environmental Science, Policy, and Management; Public Health; and the Lawrence Berkeley National Laboratory.</p>
+]]>
+</abouttheprogramtext>
+<admissionstext name="Admissions">
+<![CDATA[
+<h3 class="Normal1">Admission to the University</h3>
+ <h3><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Applying for Graduate Admission</span></h3> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Thank you for considering UC Berkeley for graduate study! UC Berkeley offers more than 120 graduate programs representing the breadth and depth of interdisciplinary scholarship. The <a href="https://grad.berkeley.edu/admissions/choosing-your-program/list/">Graduate Division hosts a complete list</a> of graduate academic programs, departments, degrees offered, and application deadlines can be found on the </span>Graduate Division website.</p> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Prospective students must submit an online application to be considered for admission, in addition to any supplemental materials specific to the program for which they are applying. The online application and steps to take to apply can be found on the </span><a href="https://grad.berkeley.edu/admissions/steps-to-apply/">Graduate Division website</a>.</p> <h3><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Admission Requirements</span></h3> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">The minimum graduate admission requirements are:</span></p> <ol> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">A bachelor’s degree or recognized equivalent from an accredited institution;</span></p> 	</li> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">A satisfactory scholastic average, usually a minimum grade-point average (GPA) of 3.0 (B) on a 4.0 scale; and</span></p> 	</li> 	<li> 	<p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">Enough undergraduate training to do graduate work in your chosen field.</span></p> 	</li> </ol> <p><span id="docs-internal-guid-f9088187-7fff-9245-98e2-807e1cd396e6">For a list of requirements to complete your graduate application, please see the </span><a href="https://grad.berkeley.edu/admissions/steps-to-apply/requirements/#">Graduate Division’s Admissions Requirements page</a>. It is also important to check with the program or department of interest, as they may have additional requirements specific to their program of study and degree. Department contact information can be found <a href="https://guide.berkeley.edu/2024-25/graduate/degree-programs/">here</a>.</p> <h3>Where to apply?</h3> <p><span id="docs-internal-guid-8bf82ab4-7fff-874b-aaba-069d2c6bbb54">Visit the Berkeley Graduate Division </span><a href="http://grad.berkeley.edu/admissions/apply/">application page</a>.</p>
+]]>
+</admissionstext>
+<doctoraldegreerequirementstext name="Doctoral Degree Requirements">
+<![CDATA[
+<h3>Normative Time Requirements</h3>
+<p class="Normal1">Normative time is defined as the elapsed time in years that under normal circumstances would be needed to complete all requirements for the PhD degree assuming that the student engaged in full-time, uninterrupted study and is making desirable progress toward the degree. The normative time for Comparative Biochemistry is five years. Requirements include completion of course work, an oral qualifying exam, and a Ph.D. dissertation. Listed below is a sample of courses that students may take to satisfy the course requirements. The exact courses taken will vary depending on the student's research focus and goals. </p>
+<h3>Curriculum</h3>
+<table class="sc_courselist" width="100%">
+<caption class="hidden noscript">Course List</caption>
+<colgroup><col class="codecol"/><col class="titlecol"/><col align="char" char="." class="hourscol"/></colgroup><thead><tr class="hidden noscript"><th scope="col">Code</th><th scope="col">Title</th><th scope="col" class="hourscol">Units</th></tr></thead><tbody><tr class="even areaheader  firstrow"><td colspan="2"><span class="courselistcomment areaheader ">Courses Required (examples)   </span></td><td class="hourscol"/></tr>
+<tr class="odd"><td colspan="2"><span class="courselistcomment">Advanced Biochemistry/Molecular Biology:</span></td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="MCELLBI 110">MCELLBI 110</span></td><td>Molecular Biology: Macromolecular Synthesis and Cellular Function</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="MCELLBI 200A">MCELLBI 200A</span></td><td>Fundamentals of Molecular and Cell Biology</td><td class="hourscol">3</td></tr>
+<tr class="even"><td colspan="2"><span class="courselistcomment">Enzymes/Metabolism/Cell Biology/Plant Microbial Biology:</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="PLANTBI 200A">PLANTBI 200A</span></td><td>Plant Developmental Genetics</td><td class="hourscol">1.5</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="NUSCTX 250">NUSCTX 250</span></td><td>Advanced Topics in Metabolic Biology</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="MCELLBI C214">MCELLBI C214</span></td><td>Protein Chemistry, Enzymology, and Bio-organic Chemistry</td><td class="hourscol">2</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="MCELLBI 230">MCELLBI 230</span></td><td>Advanced Cell and Developmental Biology</td><td class="hourscol">4</td></tr>
+<tr class="odd"><td colspan="2"><span class="courselistcomment">Physical Biochemistry:</span></td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="MCELLBI 206">MCELLBI 206</span></td><td>Physical Biochemistry</td><td class="hourscol">3</td></tr>
+<tr class="odd"><td class="codecol"><span class="code_bubble" data-code-bubble="CHEM 270A">CHEM 270A/270B</span></td><td>Advanced Biophysical Chemistry I</td><td class="hourscol">1</td></tr>
+<tr class="even"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPBIO 294">COMPBIO 294</span></td><td>Comparative Biochemistry Seminar</td><td class="hourscol">1</td></tr>
+<tr class="odd"><td colspan="2"><span class="courselistcomment">Grad Elective Courses per approved study list</span></td><td class="hourscol"/></tr>
+<tr class="even"><td colspan="2"><span class="courselistcomment">Grad Elective Seminar per approved study list</span></td><td class="hourscol"/></tr>
+<tr class="odd lastrow"><td class="codecol"><span class="code_bubble" data-code-bubble="COMPBIO 299">COMPBIO 299</span></td><td>Graduate Research</td><td class="hourscol">1-12</td></tr>
+</tbody></table>
+
+]]>
+</doctoraldegreerequirementstext>
+<coursestext name="Courses">
+<![CDATA[
+<h3>Comparative Biochemistry</h3>
+<div id="sc_sccoursedescs">
+<div class="coursedescs_toggleAll notinpdf"><button class="btn_expandAll">Expand all course descriptions [+]</button><button class="btn_collapseAll">Collapse all course descriptions [-]</button></div>
+<div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compbio294" data-toggle="#cb_compbio294">
+<h3 class="courseblocktitle">
+<span class="code">COMPBIO 294</span> 
+<span class="title">Comparative Biochemistry Seminar</span> 
+<span class="hours">1 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compbio294">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025, Fall 2023, Fall 2022<br/>
+The objective of this course is to provide an overview of the research activities conducted by faculty members of the Graduate Group in Comparative Biochemistry. The lectures will cover a wide range of interdisciplinary research topics reflecting the breadth of the Group. An important goal of this course is to enhance intellectual and collaborative interactions between students and faculty of the Graduate Group by increasing awareness of the</span><span class="deschide"> range of research projects. The course will be conducted in a seminar format and is required for students new to the Graduate Group. It is also recommended for advanced students currently in the Group.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Comparative Biochemistry Seminar:</span> Read More [+]</a>
+</p>
+<div id="163" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1 hour of seminar per week</p><!--<p class=""><strong>Additional Format:</strong> One hour of Seminar per week for 15 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Comparative Biochemistry/Graduate</p><p><strong>Grading:</strong> Offered for satisfactory/unsatisfactory grade only. </p></div>
+<p><a href="" class="btn-readless"><span>Comparative Biochemistry Seminar:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compbio299" data-toggle="#cb_compbio299">
+<h3 class="courseblocktitle">
+<span class="code">COMPBIO 299</span> 
+<span class="title">Graduate Research</span> 
+<span class="hours">1 - 12 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compbio299">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025, Spring 2025, Fall 2024<br/>
+Graduate student research.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Graduate Research:</span> Read More [+]</a>
+</p>
+<div id="95" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Graduate standing in the Comparative Biochemistry Graduate Group</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-12 hours of independent study per week</p><p><strong>Summer:</strong> <br/><span style="width: 15px; display: inline-block;"/>6 weeks - 2.5-30 hours of independent study per week<br/><span style="width: 15px; display: inline-block;"/>8 weeks - 1.5-22.5 hours of independent study per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of research/laboratory per week per unit.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Comparative Biochemistry/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Graduate Research:</span> Read Less [-] </a></p></div>
+</div>
+</div></div>
+]]>
+</coursestext>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

@@ -1,0 +1,410 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Aerospace Engineering (AERO ENG)</title>
+
+
+<text>
+<![CDATA[  
+<p><span>Courses</span></p>
+<div id="sc_sccoursedescs">
+<div class="coursedescs_toggleAll notinpdf"><button class="btn_expandAll">Expand all course descriptions [+]</button><button class="btn_collapseAll">Collapse all course descriptions [-]</button></div>
+<div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng1" data-toggle="#cb_aeroeng1">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 1</span> 
+<span class="title">Aerospace Engineering 1 Seminar</span> 
+<span class="hours">1 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng1">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025, Fall 2024, Fall 2023<br/>
+This is a freshman-level seminar course offered every Fall semester consisting of general-audience lectures by leading practitioners of aerospace engineering from the Bay Area and beyond. This seminar will be coordinated by a faculty member in charge of identifying and scheduling the speakers.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Aerospace Engineering 1 Seminar:</span> Read More [+]</a>
+</p>
+<div id="196" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> This seminar series is intended to provide a cutting-edge professional perspective to the students, to reinforce their appreciation for the technological and societal relevance of the discipline, and to stimulate their interest in the technical component of the aerospace engineering curriculum.</p><p><strong>Student Learning Outcomes:</strong> An appreciation of the technological challenges and professional opportunities within the discipline of aerospace engineering</p></div>
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-1 hours of seminar per week</p><!--<p class=""><strong>Additional Format:</strong> One hour of seminar per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternative to final exam. </p><p><strong>Instructors:</strong> Papadopoulos, Tomlin, Fratoni, Leachman, Minor</p></div>
+<p><a href="" class="btn-readless"><span>Aerospace Engineering 1 Seminar:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng2" data-toggle="#cb_aeroeng2">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 2</span> 
+<span class="title">Aerospace Engineering 2 Seminar</span> 
+<span class="hours">1 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng2">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2025, Spring 2024, Spring 2023<br/>
+This is a freshman-level seminar course offered every Spring semester that showcases aerospace-related research by the UC Berkeley campus engineering and scientific community (including Lawrence Berkeley National Laboratory and the Space Sciences Laboratory). This seminar will be coordinated by one of the faculty who will be in charge of scheduling the speakers.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Aerospace Engineering 2 Seminar:</span> Read More [+]</a>
+</p>
+<div id="242" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> This seminar series is intended to introduce first-year engineering majors to the wide array of aerospace-related research conducted on campus and to serve as an intellectual inspiration to those who contemplate pursuing the aerospace engineering major.</p><p><strong>Student Learning Outcomes:</strong> An appreciation of the breadth of aerospace engineering and the opportunities of undergraduate student engagement in aerospace-related research on campus.</p></div>
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-1 hours of seminar per week</p><!--<p class=""><strong>Additional Format:</strong> One hour of seminar per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternative to final exam. </p><p><strong>Instructors:</strong> Papadopoulos, Tomlin, Fratoni, Leachman, Minor</p></div>
+<p><a href="" class="btn-readless"><span>Aerospace Engineering 2 Seminar:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng10" data-toggle="#cb_aeroeng10">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 10</span> 
+<span class="title">Introduction to Aerospace Engineering Design</span> 
+<span class="hours">4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng10">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024, Fall 2023<br/>
+This course introduces mathematical engineering concepts and a wide range of analysis and design techniques of relevance to aerospace engineering via approximately 3-week modules covering the following topics: dynamics and control of a small quad-rotor aircraft; dynamics of elliptic, hyperbolic, and parabolic orbits, including rendezvous of objects in the same circular orbit; control volume analysis of a rocket engine; sling-shot effect to drive</span><span class="deschide"> space probes into space; thermal control in outer space; optimization of airfoils using morphing techniques; rapid prototyping-assisted design of lightweight materials.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Introduction to Aerospace Engineering Design:</span> Read More [+]</a>
+</p>
+<div id="417" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Prerequisite: <span class="code_bubble" data-code-bubble="MATH 51">MATH 51</span>, <span class="code_bubble" data-code-bubble="MATH 52">MATH 52</span>, <span class="code_bubble" data-code-bubble="MATH 53">MATH 53</span> (may be taken concurrently), <span class="code_bubble" data-code-bubble="PHYSICS 7A">PHYSICS 7A</span>; and programming (<span class="code_bubble" data-code-bubble="COMPSCI 61A">COMPSCI 61A</span> or <span class="code_bubble" data-code-bubble="ENGIN 7">ENGIN 7</span>)</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture and 1 hour of laboratory per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture and one hour of laboratory per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Final exam required. </p><p><strong>Instructors:</strong> Papadopoulos, Marcus, Tomlin, Savas, Beyen, Minor</p></div>
+<p><a href="" class="btn-readless"><span>Introduction to Aerospace Engineering Design:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng24" data-toggle="#cb_aeroeng24">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 24</span> 
+<span class="title">Freshman Seminars</span> 
+<span class="hours">1 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng24">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2023<br/>
+The Berkeley Seminar Program has been designed to provide new students with the opportunity to explore an intellectual topic with a faculty member in a small-seminar setting. Berkeley Seminars are offered in all campus departments, and topics vary from department to department and semester to semester.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Freshman Seminars:</span> Read More [+]</a>
+</p>
+<div id="762" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> To introduce interested students to a particular component of aerospace engineering and to demonstrate the technological challenges, as well as the broader societal impact of the discipline.</p><p><strong>Student Learning Outcomes:</strong> Upon completion of this seminar, the student will have attained a critical understanding of the intersection of science, technology, and society in the context of an aerospace-related topic.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit when topic changes.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1 hour of seminar per week</p><!--<p class=""><strong>Additional Format:</strong> One hour of seminar per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Final Exam To be decided by the instructor when the class is offered. </p></div>
+<p><a href="" class="btn-readless"><span>Freshman Seminars:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng98" data-toggle="#cb_aeroeng98">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 98</span> 
+<span class="title">Supervised Group Study and Research</span> 
+<span class="hours">1 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng98">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2025<br/>
+Organized group study on various topics selected by lower division students under the sponsorship and direction of a member of the Aerospace Engineering faculty.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Supervised Group Study and Research:</span> Read More [+]</a>
+</p>
+<div id="774" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Consent of instructor. Lower division standing</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-4 hours of directed group study per week</p><p><strong>Summer:</strong> 10 weeks - 1.5-6 hours of directed group study per week</p><!--<p class=""><strong>Additional Format:</strong> One to four hours of directed group study per week. One and one-half to six hours of directed group study per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternative to final exam. </p></div>
+<p><a href="" class="btn-readless"><span>Supervised Group Study and Research:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng100" data-toggle="#cb_aeroeng100">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 100</span> 
+<span class="title">Aerospace Capstone</span> 
+<span class="hours">4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng100">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025<br/>
+This capstone course challenges students to integrate their aerospace knowledge to design, analyze and build a system for an aerospace mission. Students can choose to focus on astronautical satellite systems or aeronautical drone systems. The course covers topics including structures, materials and environments, orbital and flight mechanics, attitude determination, stability and control, aeronautical and astronautical propulsion, aerodynamics, communications, and systems</span><span class="deschide"> engineering.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Aerospace Capstone:</span> Read More [+]</a>
+</p>
+<div id="106" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> This course is the capstone design experience for the Aerospace Engineering Program challenging undergraduate majors to apply their learning to practically design, analyze and build a system addressing a mission need. The course guides students through full-system design lifecycle processes, which include identifying system requirements, developing a preliminary design, analyzing and prototyping the design, identifying critical subsystem designs, and finally assessing the test and/or flight readiness. The course integrates theoretical knowledge in lectures, hands-on work in the lab and machine shop, with practical insights through guest lectures by industry experts. This capstone bridges theory and practice in a fast-paced, future-focused course.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="MEC ENG 100">MEC ENG 100</span> (Instrumentation or equivalent), <span class="code_bubble" data-code-bubble="MEC ENG 104">MEC ENG 104</span> (Dynamics or equivalent), <span class="code_bubble" data-code-bubble="MEC ENG 132">MEC ENG 132</span> (Controls or equivalent), <span class="code_bubble" data-code-bubble="MEC ENG 106">MEC ENG 106</span> Fluid Mechanics</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture and 3 hours of laboratory per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture and three hours of laboratory per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p></div>
+<p><a href="" class="btn-readless"><span>Aerospace Capstone:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroengc162" data-toggle="#cb_aeroengc162">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG C162</span> 
+<span class="title">Introduction to Flight Mechanics</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroengc162">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024, Fall 2023<br/>
+This course introduces flight mechanics and a wide range of analysis and design techniques of relevance to the flight and performance characteristics of aerospace vehicles. The course consists of 6 major modules with the following topics: introduction, flow types, lift and drag, aircraft performance, stability and control, and, prominently, space flight. The entire course is enriched with numerous practical examples from real life that help to</span><span class="deschide"> understand the practical use of the subject matter.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Introduction to Flight Mechanics:</span> Read More [+]</a>
+</p>
+<div id="262" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> This course intends to introduce undergraduate engineering majors with an interest in aerospace engineering to analysis and design techniques of relevance to the flight and performance characteristics of aerospace vehicles in a self-contained manner and in anticipation of the engineering science coursework in the upper division. Simultaneously, the course intends to make tangible connections between the theory and relevant practical examples in aerospace engineering by means of the discussion of research facilities at NASA Ames (wind-tunnels and simulators), X-planes, relevant airliner accidents, launch and re-entry telemetry data, etc.</p><p><strong>Student Learning Outcomes:</strong> Upon completion of this course, students should be able to:<br/>
+•<br/>
+Calculate lift and drag of a 2D airfoil and a 3D wing in subsonic and supersonic speed regimes<br/>
+•<br/>
+Calculate thrust and power required for level flight<br/>
+•<br/>
+Compute the range and endurance of propeller-driven as well as jet-powered aircraft<br/>
+•<br/>
+Compute the necessary runway length for takeoff and landing<br/>
+•<br/>
+Analyze aircraft trim conditions<br/>
+•<br/>
+Assess longitudinal balance and static stability of an aircraft<br/>
+•<br/>
+Find orbit parameters from the orbital geometry<br/>
+•<br/>
+Design a Hohmann orbit transfer and compute the total DV<br/>
+•<br/>
+Calculate peak deceleration and speed at touchdown in a re-entry path for ballistic as well as gliding flight.<br/>
+•<br/>
+Describe and discuss various design methodologies and their trade-offs.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="MATH 52">MATH 52</span>; <span class="code_bubble" data-code-bubble="PHYSICS 7A">PHYSICS 7A</span>; and <span class="code_bubble" data-code-bubble="MEC ENG 106">MEC ENG 106</span> (may be taken concurrently)</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Final exam required. </p><p><strong>Instructors:</strong> Lombaerts, Papadopoulos</p><p><strong>Also listed as:</strong> MEC ENG C162</p></div>
+<p><a href="" class="btn-readless"><span>Introduction to Flight Mechanics:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroengc166" data-toggle="#cb_aeroengc166">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG C166</span> 
+<span class="title">Introduction to Compressible Flow</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroengc166">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2024<br/>
+This course introduces the theory of compressible flows (gases) and the mathematics representation of different flow regimes. Students will learn about the governing equations of general compressible flows and special cases such as inviscid and irrotational flows. The course will cover the following topics: 1D-flow, converging-diverging nozzle, normal and oblique shock definitions and practical examples for aerospace applications, Mach waves, wave equation, shock tube</span><span class="deschide">, transonic flow, supersonic flow, method of characteristics, and an introduction to hypersonic flows. Practical examples of aerospace applications such as turbomachinery flows, flow past an airfoil and a 3D wing will be included.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Introduction to Compressible Flow:</span> Read More [+]</a>
+</p>
+<div id="244" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> This course intends to introduce undergraduate engineering majors with an interest in aerospace engineering to the theory and concepts of compressible flow regimes, their definitions, governing equations, and techniques to evaluate flow characteristics using a variety of real-world aerospace use cases including both internal and external flows.</p><p><strong>Student Learning Outcomes:</strong> • Be able to explain various terms in the governing equations of compressible flows and describe assumptions and derive equations for special flow types such as inviscid flows, quasi 1D flows, and irrotational flows.<br/>
+• Define compressible flow and be able to provide a quantitative estimation of a flow to be compressible.<br/>
+• Explain the flow behavior and characteristics in subsonic, transonic, supersonic and hypersonic flow regimes.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="MEC ENG 104">MEC ENG 104</span>, <span class="code_bubble" data-code-bubble="MEC ENG 163">MEC ENG 163</span></p><p><strong>Credit Restrictions:</strong> Students will receive no credit for <span class="code_bubble" data-code-bubble="AERO ENG C166">AERO ENG C166</span> after completing MEC ENG 166. A deficient grade in <span class="code_bubble" data-code-bubble="AERO ENG C166">AERO ENG C166</span> may be removed by taking MEC ENG 166, or MEC ENG 166.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Final exam required. </p><p><strong>Instructors:</strong> Papadopoulos, Gollner, Marcus, Savas</p><p><strong>Also listed as:</strong> MEC ENG C166</p></div>
+<p><a href="" class="btn-readless"><span>Introduction to Compressible Flow:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroengc184" data-toggle="#cb_aeroengc184">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG C184</span> 
+<span class="title">Flight Vehicle Structures and Aeroelasticity</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroengc184">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2025<br/>
+This course introduces engineering students to the analysis and design of load-bearing components of flight structures, ranging from subsonic aircraft to rockets. Emphasis is placed on the quasi-static and dynamic analysis of structural components which are prevalent in aerospace engineering. Attention is also devoted to a comprehensive design roadmap of flight vehicle structures from the full system- to the individual component-level</span><br/>
+
+ <a href="" class="btn-readmore"><span>Flight Vehicle Structures and Aeroelasticity:</span> Read More [+]</a>
+</p>
+<div id="920" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> 1. Familiarize students with the different load-bearing components and loads encountered in flight vehicles.<br/>
+<br/>2. Sharpen the students’ skills in the statics and dynamics of thin-walled structures.<br/>
+<br/>3. Enhance the students’ aerospace engineering design skills by leveraging the use of the finite element method as a tool for both global and local analysis.<br/></p><p><strong>Student Learning Outcomes:</strong> Ability to design a system, component, or process to meet desired needs within realistic constraints such as economic, environmental, social, political, ethical, health and safety, manufacturability, and sustainability.<br/>
+<br/>
+(g) A knowledge of contemporary issues.<br/>
+<br/>
+Ability to apply knowledge of mathematics, science, and engineering.<br/>
+<br/>
+Ability to design and conduct experiments, as well as to analyze and interpret data<br/>
+Ability to identify, formulate, and solve engineering problems.<br/>
+<br/>
+Ability to use the techniques, skills, and modern engineering tools necessary for engineering practice.<br/>
+<br/>
+The broad education necessary to understand the impact of engineering solutions in a global, economic, environmental, and societal context.<br/>
+<br/>
+Understanding of professional and ethical responsibility.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="CIV ENG C30">CIV ENG C30</span> / <span class="code_bubble" data-code-bubble="MEC ENG C85">MEC ENG C85</span>, and <span class="code_bubble" data-code-bubble="MEC ENG 104">MEC ENG 104</span> or <span class="code_bubble" data-code-bubble="CIV ENG 126">CIV ENG 126</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture and 1 hour of laboratory per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture and one hour of laboratory per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Final exam required. </p><p><strong>Instructor:</strong> Papadopoulos</p><p><strong>Formerly known as:</strong> Mechanical Engineering 184</p><p><strong>Also listed as:</strong> CIV ENG C138/MEC ENG C184</p></div>
+<p><a href="" class="btn-readless"><span>Flight Vehicle Structures and Aeroelasticity:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng193" data-toggle="#cb_aeroeng193">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 193</span> 
+<span class="title">Special Topics in Aerospace Engineering</span> 
+<span class="hours">1 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng193">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2025<br/>
+This course covers current topics of interest in Aerospace Engineering. Topics and content may vary semester to semester.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Special Topics in Aerospace Engineering:</span> Read More [+]</a>
+</p>
+<div id="968" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> Varies with Course. To introduce aerospace-focused students in a cogent and comprehensive manner to select topics related to the engineering systems, processes, and practices encountered in atmospheric and/or space flight.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Upper-division standing is required. Course prerequisites vary and depend on the specific topic of the course, per the discretion of the instructor</p><p><strong>Repeat rules:</strong> Course may be repeated for credit when topic changes. Students may enroll in multiple sections of this course within the same semester.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-4 hours of lecture per week</p><p><strong>Summer:</strong> <br/><span style="width: 15px; display: inline-block;"/>6 weeks - 2.5-10 hours of lecture per week<br/><span style="width: 15px; display: inline-block;"/>8 weeks - 1-4 hours of lecture per week<br/><span style="width: 15px; display: inline-block;"/>10 weeks - 2-4 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> One to four hours of lecture per week. Two to four hours of lecture per week for 10 weeks. One to four hours of lecture per week for 8 weeks. Two and one-half to ten hours of lecture per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Final exam required. </p><p><strong>Instructor:</strong> Faculty</p></div>
+<p><a href="" class="btn-readless"><span>Special Topics in Aerospace Engineering:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroengc193p" data-toggle="#cb_aeroengc193p">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG C193P</span> 
+<span class="title">The Final Frontier? Space Technology and National Security Policy</span> 
+<span class="hours">4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroengc193p">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025<br/>
+This course explores the intersection of space and national security policy, focusing on the impacts of the evolving strategic environment in space. Students examine the key actors, technologies, and policy frameworks that shape the role of space in the global economy and in modern defense. Topics include: satellite technologies, the militarization of space, the role of private industry in the domain, and governance challenges posed by emerging technologies. The course</span><span class="deschide"> engages with case studies on U.S., Russian, and Chinese space policies, and international efforts to govern space. By the end of the course, students will understand how space capabilities influence international security and are prepared to take part in policy debates.</span><br/>
+
+ <a href="" class="btn-readmore"><span>The Final Frontier? Space Technology and National Security Policy:</span> Read More [+]</a>
+</p>
+<div id="623" class="coursedetails" aria-expanded="false">
+
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture and 1 hour of discussion per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture and one hour of discussion per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p><p><strong>Instructor:</strong> Reddie</p><p><strong>Also listed as:</strong> PUB POL C151</p></div>
+<p><a href="" class="btn-readless"><span>The Final Frontier? Space Technology and National Security Policy:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroengh194" data-toggle="#cb_aeroengh194">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG H194</span> 
+<span class="title">Honors Undergraduate Research</span> 
+<span class="hours">2 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroengh194">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Prior to 2007<br/>
+Undergraduate students in good academic standing who have completed a satisfactory number of science and engineering courses may pursue original honors research under the supervision of a faculty member. A minimum of 3 units of <span class="code_bubble" data-code-bubble="AERO ENG H194">AERO ENG H194</span> may be considered as equivalent to one technical elective course in the Aerospace Engineering major subject to the approval of the Director of Aerospace Engineering programs in the College of Engineering.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Honors Undergraduate Research:</span> Read More [+]</a>
+</p>
+<div id="718" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> A minimum cumulative GPA of 3.3. Consent of instructor, junior or senior standing</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 2-4 hours of independent study per week</p><p><strong>Summer:</strong> <br/><span style="width: 15px; display: inline-block;"/>6 weeks - 1-5 hours of independent study per week<br/><span style="width: 15px; display: inline-block;"/>8 weeks - 4-8 hours of independent study per week</p><!--<p class=""><strong>Additional Format:</strong> Two to four hours of independent study per week. Four to eight hours of independent study per week for 8 weeks. One to five hours of independent study per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p></div>
+<p><a href="" class="btn-readless"><span>Honors Undergraduate Research:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng196" data-toggle="#cb_aeroeng196">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 196</span> 
+<span class="title">Undergraduate Research</span> 
+<span class="hours">2 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng196">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Prior to 2007<br/>
+Undergraduate students in good standing who have completed a satisfactory number of science and engineering courses may pursue original research under the supervision of a faculty member. A minimum of 3 units of <span class="code_bubble" data-code-bubble="AERO ENG 196">AERO ENG 196</span> may be considered as equivalent to one technical elective course in the Aerospace Engineering major subject to the approval of the Director of Aerospace Engineering programs in the College of Engineering.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Undergraduate Research:</span> Read More [+]</a>
+</p>
+<div id="622" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Consent of instructor, junior or senior standing</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 2-4 hours of independent study per week</p><p><strong>Summer:</strong> <br/><span style="width: 15px; display: inline-block;"/>6 weeks - 5-10 hours of independent study per week<br/><span style="width: 15px; display: inline-block;"/>8 weeks - 4-8 hours of independent study per week</p><!--<p class=""><strong>Additional Format:</strong> Two to four hours of independent study per week. Four to eight hours of independent study per week for 8 weeks. Five to ten hours of independent study per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p></div>
+<p><a href="" class="btn-readless"><span>Undergraduate Research:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng197" data-toggle="#cb_aeroeng197">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 197</span> 
+<span class="title">Undergraduate Aerospace Engineering Field Studies</span> 
+<span class="hours">0.5 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng197">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Prior to 2007<br/>
+Supervised field experience relative to specific aspects of practice in aerospace engineering. Under guidance of a faculty member, the student will work in government or industry, primarily in an internship setting or related type of short-time project. Emphasis is placed on attaining practical experience in the aerospace engineering field.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Undergraduate Aerospace Engineering Field Studies:</span> Read More [+]</a>
+</p>
+<div id="387" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> To allow students to undertake an internship or related field study as part of their regular studies.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1.5-12 hours of internship per week</p><p><strong>Summer:</strong> <br/><span style="width: 15px; display: inline-block;"/>6 weeks - 4-30 hours of internship per week<br/><span style="width: 15px; display: inline-block;"/>10 weeks - 2.5-18 hours of internship per week</p><!--<p class=""><strong>Additional Format:</strong> One and one-half to twelve hours of internship per week. Two and one-half to eightteen hours of internship per week for 10 weeks. Four to thirty hours of internship per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternative to final exam. </p></div>
+<p><a href="" class="btn-readless"><span>Undergraduate Aerospace Engineering Field Studies:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng198" data-toggle="#cb_aeroeng198">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 198</span> 
+<span class="title">Directed Group Study for Advanced Undergraduates</span> 
+<span class="hours">1 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng198">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2025, Fall 2024, Spring 2024<br/>
+Group study of a selected topic or topics in Aerospace Engineering. Credit for 198 or 199 courses combined may not exceed 4 units in any single term. See College for other restrictions.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Directed Group Study for Advanced Undergraduates:</span> Read More [+]</a>
+</p>
+<div id="853" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Upper division standing and good academic standing</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-4 hours of directed group study per week</p><p><strong>Summer:</strong> 10 weeks - 1.5-6 hours of directed group study per week</p><!--<p class=""><strong>Additional Format:</strong> One to four hours of directed group study per week. One and one-half to six hours of directed group study per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternative to final exam. </p></div>
+<p><a href="" class="btn-readless"><span>Directed Group Study for Advanced Undergraduates:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_aeroeng199" data-toggle="#cb_aeroeng199">
+<h3 class="courseblocktitle">
+<span class="code">AERO ENG 199</span> 
+<span class="title">Supervised Independent Study</span> 
+<span class="hours">1 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_aeroeng199">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Prior to 2007<br/>
+Undergraduate students in good standing who have completed a satisfactory number of science and engineering courses may pursue supervised independent study under the supervision of a faculty member.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Supervised Independent Study:</span> Read More [+]</a>
+</p>
+<div id="909" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Consent of instructor, junior and senior standing</p><p><strong>Repeat rules:</strong> Course may be repeated for credit without restriction.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-4 hours of independent study per week</p><p><strong>Summer:</strong> <br/><span style="width: 15px; display: inline-block;"/>6 weeks - 1-5 hours of independent study per week<br/><span style="width: 15px; display: inline-block;"/>8 weeks - 1-4 hours of independent study per week</p><!--<p class=""><strong>Additional Format:</strong> One to four hours of independent study per week. One to four hours of independent study per week for 8 weeks. One to five hours of independent study per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Aerospace Engineering/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p></div>
+<p><a href="" class="btn-readless"><span>Supervised Independent Study:</span> Read Less [-] </a></p></div>
+</div>
+</div></div>
+  
+]]>
+</text>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

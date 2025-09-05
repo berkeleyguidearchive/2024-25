@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Geospatial Information Science and Technology</title>
+
+
+<text>
+<![CDATA[  
+<xml/>
+  
+]]>
+</text>
+<abouttheprogramtext name="About the Program">
+<![CDATA[
+<h3>Minor</h3>
+<p>The minor in Geospatial Information Science and Technology (GIST) has been approved by three departments at UC Berkeley. The Departments of Environmental Science, Policy, and Management in the College of Natural Resources, City and Regional Planning in the College of Environmental Design, and Geography in the College of Letters &amp; Science offer minors in GIST which includes courses across campus. These programs serve students in geography and other social sciences, archaeology, environmental science, policy and management, city and regional planning, humanities, architecture, landscape architecture and environmental planning, civil and environmental engineering, public policy, and environmental public health. The minor is open to all majors at UC Berkeley.</p>
+<h3>Declaring the Minor</h3>
+<p>The Geospatial Information Science and Technology minor is available to any current UC Berkeley student in good academic standing. The deadline to complete this minor program is before your degree at UC Berkeley has posted. For more information, please visit <a href="https://nature.berkeley.edu/advising/minors/gist">https://nature.berkeley.edu/advising/minors/gist</a></p>
+]]>
+</abouttheprogramtext>
+<minorrequirementstext name="Minor Requirements">
+<![CDATA[
+<p>Students who have a strong interest in an area of study outside their major often decide to complete a minor program. These programs have set requirements.</p>
+<h3>General Guidelines</h3>
+<p class="Default"><strong>Completing the Geospatial Information Science and Technology Minor Program</strong></p>
+<ol>
+	<li class="Default">All minors must be declared no later than one semester before a student's Expected Graduation Term (EGT). If the semester before EGT is fall or spring, the deadline is the last day of RRR week. If the semester before EGT is summer, the deadline is the final Friday of Summer Sessions. To declare a minor, contact the department advisor for information on requirements, and the declaration process. </li>
+	<li class="Default"><strong>Students must complete one required prerequisite and at least five upper division courses.</strong> At least three upper division courses must be selected from the restricted elective list.</li>
+	<li class="Default">Students must check with their home college for overlap restrictions between majors and minors.</li>
+	<li class="Default">All courses must be taken for a letter grade and the cumulative minor GPA must be 2.0 or higher.</li>
+</ol>
+<h3>Requirements </h3>
+<div data-angle="0" data-canvas-width="313.98758021163934" data-font-name="Times" dir="ltr">
+<table class="sc_courselist" width="100%">
+<caption class="hidden noscript">Course List</caption>
+<colgroup><col class="codecol"/><col class="titlecol"/><col align="char" char="." class="hourscol"/></colgroup><thead><tr class="hidden noscript"><th scope="col">Code</th><th scope="col">Title</th><th scope="col" class="hourscol">Units</th></tr></thead><tbody><tr class="even areaheader  firstrow"><td colspan="2"><span class="courselistcomment areaheader ">Prerequisite, select one course from the following list.</span> <sup>1</sup></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 72">ESPM 72</span></div></td><td>Introduction to Geographic Information Systems [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 80">GEOG 80</span></div></td><td>An Introduction to Geospatial Technologies: Mapping, Space and Power [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td colspan="2"/><td class="hourscol"/></tr>
+<tr class="even areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Upper Division Courses - Restricted Elective Courses: Select at least 3 courses from the following list.</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 164">ESPM 164</span></div></td><td>GIS and Environmental Science [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM C177">ESPM/LD ARCH C177</span></div></td><td>GIS and Environmental Spatial Data Analysis [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 173">ESPM 173</span></div></td><td>Introduction to Ecological Data Analysis [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 183">GEOG 183</span></div></td><td>Cartographic Representation [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 185">GEOG 185</span></div></td><td>Earth System Remote Sensing [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 187">GEOG 187</span></div></td><td>Geographic Information Analysis [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG C188">GEOG/LD ARCH C188</span></div></td><td>Geographic Information Science [4]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="LD ARCH C177">LD ARCH/ESPM C177</span></div></td><td>GIS and Environmental Spatial Data Analysis [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="LD ARCH C188">LD ARCH/GEOG C188</span></div></td><td>Geographic Information Science [4]</td><td class="hourscol"/></tr>
+<tr class="even areaheader "><td colspan="2"><span class="courselistcomment areaheader ">Upper Division Courses - Additional Elective Courses: Select final upper division courses from the lists above or below.</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td colspan="2"><span class="courselistcomment">Undergraduate Courses</span></td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="COMPSCI 160">COMPSCI 160</span></div></td><td>User Interface Design and Development [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="CY PLAN 110">CY PLAN 110</span></div></td><td>Introduction to City Planning [4]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="EPS 101">EPS 101</span></div></td><td>Field Geology and Digital Mapping [4]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 137">ESPM 137</span></div></td><td>Landscape Ecology [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 172">ESPM 172</span></div></td><td>Remote Sensing of the Environment [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 186">GEOG 186</span></div></td><td>Web Cartography [5]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="LD ARCH 110">LD ARCH 110</span></div></td><td>Ecological Analysis [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="LD ARCH 130">LD ARCH 130</span></div></td><td>Sustainable Landscapes and Cities [4]</td><td class="hourscol"/></tr>
+<tr class="even"><td colspan="2"><span class="courselistcomment">Graduate Courses (Graduate courses may be used with the consent of instructor and with the completion of necessary prerequisites.)</span></td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="CY PLAN 204C">CY PLAN 204C</span></div></td><td>Analytic and Research Methods for Planners: Introduction to GIS and City Planning [4]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="CY PLAN 255">CY PLAN 255</span></div></td><td>Urban Informatics and Visualization [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 271">ESPM 271</span></div></td><td>Advanced Remote Sensing of Natural Resources [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="ESPM 290">ESPM 290</span></div></td><td>Special Topics in Environmental Science, Policy, and Management [1-4] (Depends on topic, see minor advisor for details.)</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 282">GEOG 282</span></div></td><td>Geographic Information Systems: Applications in Geographical Research [4]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="GEOG 285">GEOG 285</span></div></td><td>Topics in Earth System Remote Sensing [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="LD ARCH 221">LD ARCH 221</span></div></td><td>Quantitative Methods in Environmental Planning [3]</td><td class="hourscol"/></tr>
+<tr class="even"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="LD ARCH 289">LD ARCH 289</span></div></td><td>Applied Remote Sensing [3]</td><td class="hourscol"/></tr>
+<tr class="odd"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="PB HLTH 272A">PB HLTH 272A</span></div></td><td>Course Not Available [4]</td><td class="hourscol"/></tr>
+<tr class="even lastrow"><td class="codecol"><div style="margin-left:20px;" class="blockindent"><span class="code_bubble" data-code-bubble="PUB POL 290">PUB POL 290</span></div></td><td>Special Topics in Public Policy [1-4] (Depends on topic, see minor advisor for details.)</td><td class="hourscol"/></tr>
+</tbody></table>
+
+</div>
+<div data-angle="0" data-canvas-width="313.98758021163934" data-font-name="Times" dir="ltr">
+<dl class="sc_footnotes" aria-label="Footnotes"><dt> <sup> 1 </sup> </dt><dd><p class="noindent">For additional preparation, students might consider taking optional coursework involving programming such as COMP SCI 61A. Students should also consider attending Geoglunch Seminars. Go to <a href="http://gif.berkeley.edu/about/geolunch.html">http://gif.berkeley.edu/about/geolunch.html</a> for more information.</p></dd></dl>
+</div>
+<div data-angle="0" data-canvas-width="313.98758021163934" data-font-name="Times" dir="ltr"> </div>
+]]>
+</minorrequirementstext>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

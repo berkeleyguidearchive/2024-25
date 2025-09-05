@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Computing, Data Science, and Society (CDSS)</title>
+
+
+<text>
+<![CDATA[  
+<h4>Courses</h4>
+<div id="sc_sccoursedescs">
+<div class="coursedescs_toggleAll notinpdf"><button class="btn_expandAll">Expand all course descriptions [+]</button><button class="btn_collapseAll">Collapse all course descriptions [-]</button></div>
+<div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cdss94" data-toggle="#cb_cdss94">
+<h3 class="courseblocktitle">
+<span class="code">CDSS 94</span> 
+<span class="title">Special Topics in CDSS</span> 
+<span class="hours">1 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cdss94">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Not yet offered<br/>
+Topics will vary semester to semester.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Special Topics in CDSS:</span> Read More [+]</a>
+</p>
+<div id="594" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit when topic changes. Students may enroll in multiple sections of this course within the same semester.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 1-3 hours of lecture, 0-2 hours of discussion, and 0-2 hours of laboratory per week</p><p><strong>Summer:</strong> 8 weeks - 2-6 hours of lecture, 0-2 hours of discussion, and 0-2 hours of laboratory per week</p><!--<p class=""><strong>Additional Format:</strong> One to three hours of lecture and zero to two hours of discussion and zero to two hours of laboratory per week. Two to six hours of lecture and zero to two hours of discussion and zero to two hours of laboratory per week for 8 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computing, Data Science, and Society/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Letter grade. Alternate method of final assessment during regularly scheduled final exam group (e.g., presentation, final project, etc.). </p></div>
+<p><a href="" class="btn-readless"><span>Special Topics in CDSS:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_cdss198" data-toggle="#cb_cdss198">
+<h3 class="courseblocktitle">
+<span class="code">CDSS 198</span> 
+<span class="title">Directed Group Studies for Advanced Undergraduates</span> 
+<span class="hours">1 - 4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_cdss198">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025, Spring 2025<br/>
+Group study of selected topics, which will vary from semester to semester.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Directed Group Studies for Advanced Undergraduates:</span> Read More [+]</a>
+</p>
+<div id="637" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Repeat rules:</strong> Course may be repeated for credit when topic changes. Students may enroll in multiple sections of this course within the same semester.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 0.5-2 hours of directed group study per week</p><!--<p class=""><strong>Additional Format:</strong> One-half to two hours of directed group study per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computing, Data Science, and Society/Undergraduate</p><p><strong>Grading/Final exam status:</strong> Offered for pass/not pass grade only. Alternative to final exam. </p></div>
+<p><a href="" class="btn-readless"><span>Directed Group Studies for Advanced Undergraduates:</span> Read Less [-] </a></p></div>
+</div>
+</div></div>
+  
+]]>
+</text>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

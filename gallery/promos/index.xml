@@ -1,0 +1,549 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Promos</title>
+
+
+<text>
+<![CDATA[  
+<xml/>
+  	<style>
+	.promo-blocks .promo {
+		margin: 0 12px 12px 0;
+		width: 260px;
+		height: 350px;
+		float: left;
+	}
+	.promo-blocks .promo:nth-child(3) {
+   		margin-right: 0;
+	}
+	.promo-blocks .promo .button {
+		padding: 6px 5px;
+	}
+
+	/*General Overrides*/
+	#content .promo-blocks a[target=_blank]:after {content: none;}
+	</style>
+	<div class="promo-blocks">
+	<div class="promo clearfix">
+		<h3><a href="" target="_blank">PROMOS FOR ANY PAGE:</a></h3>
+		<p>The following promos are appropriate for graduate and undergraduate pages. <br /><br />If you scroll down, you'll find three more promo collections specifically made for graduate, undergraduate, or specific department audiences.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://diversity.berkeley.edu/" target="_blank">Division of Equity & Inclusion</a></h3>
+		<img src="/2024-25/gallery/promos/all-DEI-22-thumb.jpg" alt="" />
+		<p>The Division of Equity & Inclusion provides leadership, accountability, and inspiration to the UC Berkeley campus in integrating equity, inclusion, and diversity into all aspects of university life.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://arts.berkeley.edu/" target="_blank">Arts Research Center</a></h3>
+		<img src="/2024-25/gallery/promos/all-arts-research-center-thumb.jpg" alt="" />
+		<p>Explore the Arts Research Center at UC Berkeley — a think tank for the arts and a genuinely interdisciplinary space.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://www.bampfa.berkeley.edu/" target="_blank">Berkeley Art Museum/Pacific Film Archive</a></h3>
+		<img src="/2024-25/gallery/promos/all-berkeley-art-museum-pacific-film-archive-thumb.jpg" alt="" />
+		<p>Through art and film programs, collections and research resources, BAM/PFA is the visual arts center of UC Berkeley.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://blc.berkeley.edu" target="_blank">Berkeley Language Center (BLC)</a></h3>
+		<img src="/2024-25/gallery/promos/all-berkeley-language-center-thumb.jpg" alt="" />
+		<p>The BLC encourages and supports the learning and teaching of languages on the Berkeley campus. Find out about lecture series, workshops, reading groups, journals, travel grants, and their library.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://vcresearch.berkeley.edu/" target="_blank">Berkeley Research</a></h3>
+		<img src="/2024-25/gallery/promos/all-berkeley-research-thumb.jpg" alt="" />
+		<p>Our world-class faculty and researchers are changing the way we understand and interact with the world.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.edx.org/school/uc-berkeleyx" target="_blank">BerkeleyX</a></h3>
+		<img src="/2024-25/gallery/promos/all-berkeleyX-thumb.jpg" alt="" />
+		<p>Join the online learning revolution! BerkeleyX offers interactive online classes and MOOCs from the world’s best universities.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://botanicalgarden.berkeley.edu/" target="_blank">The UC Botanical Garden at Berkeley</a></h3>
+		<img src="/2024-25/gallery/promos/all-botanical-garden-thumb.jpg" alt="" />
+		<p>Students with a Cal ID get free admission to the beautiful UC Botanical Garden that features more than 10,000 types of plants, including many endangered species.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://publicservice.berkeley.edu/build" target="_blank">Become a BUILD Mentor</a></h3>
+		<img src="/2024-25/gallery/promos/all-BUILD-mentorship-thumb.jpg" alt="" />
+		<p>BUILD is one of the largest reading programs in the East Bay, with Cal student mentors providing one-to-one literacy support at 21 after-school locations.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://calday.berkeley.edu/" target="_blank">Something for Everyone at Cal Day</a></h3>
+		<img src="/2024-25/gallery/promos/all-cal-day-thumb.jpg" alt="" />
+		<p>Our annual open house welcomes the community, prospective students, current students, kids and families to discover what UC Berkeley is all about.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://calperformances.org/" target="_blank">Cal Performances</a></h3>
+		<img src="/2024-25/gallery/promos/all-cal-performances-thumb.jpg" alt="" />
+		<p>Immerse yourself in performances and programs from around the world that explore the intersections of education and the performing arts.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://dsp.berkeley.edu/" target="_blank">Disabled Students' Program</a></h3>
+		<img src="/2024-25/gallery/promos/all-disabled-students-program-thumb.jpg" alt="" />
+		<p>We are committed to ensuring that all students have equal access to educational opportunities at UC Berkeley.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://www.lib.berkeley.edu/about/fsm-cafe" target="_blank">The Free Speech Movement Café</a></h3>
+		<img src="/2024-25/gallery/promos/all-fsm-cafe-thumb.jpg" alt="" />
+		<p>This café commemorating the Free Speech Movement at UC Berkeley offers students a casual place to study, gather with friends, and grab a bite to eat.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://give.berkeley.edu/" target="_blank">Give to Cal</a></h3>
+		<img src="/2024-25/gallery/promos/all-give-to-cal-thumb.jpg" alt="" />
+		<p>Support Berkeley’s commitment to excellence and opportunity! Make a secure online gift by choosing a giving opportunity.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://asuc.org/honorcode/index.php" target="_blank">Honor Code</a></h3>
+		<img src="/2024-25/gallery/promos/all-honor-code-thumb.jpg" alt="" />
+		<p>“As a member of the UC Berkeley community, I act with honesty, integrity, and respect for others.”</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/morrison" target="_blank">Unplug at the Morrison Library</a></h3>
+		<img src="/2024-25/gallery/promos/all-morrison-library-thumb.jpg" alt="" />
+		<p>The Morrison Library, opened in 1928, offers students a relaxing, ambient atmosphere to take a break from technology and the rigors of academic life. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://lunchpoems.berkeley.edu" target="_blank">Lunch Poems</a></h3>
+		<img src="/2024-25/gallery/promos/all-lunch-poems-thumb.jpg" alt="" />
+		<p>Join us at noon on the first Thursday of the month in the Morrison Library in Doe Library for our free poetry reading series. And bring your lunch!</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://publicservice.berkeley.edu/" target="_blank">The UC Berkeley Public Service Center</a></h3>
+		<img src="/2024-25/gallery/promos/all-public-service-center-thumb.jpg" alt="" />
+		<p>The UC Berkeley Public Service Center connects people through shared learning and collaborative action for social justice.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://visit.berkeley.edu/campus-tourscampanile-tour/" target="_blank">Visit the Campanile</a></h3>
+		<img src="/2024-25/gallery/promos/all-sather-tower-thumb.jpg" alt="" />
+		<p>Take a break between class and ride the elevator up Sather Tower for a spectacular, sprawling view of the Bay Area.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://scienceatcal.berkeley.edu/the-sciencecal-lecture-series/" target="_blank">The Science at Cal Lecture Series</a></h3>
+		<img src="/2024-25/gallery/promos/all-science-at-cal-lecture-series-thumb.jpg" alt="" />
+		<p>Science@Cal is proud to present a series of free, public science lectures on the third Saturday of every month at 159 Mulford Hall.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://smart.berkeley.edu" target="_blank">SMART Mentoring</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/PeG_6BVJ1Xg" title="SMART Mentoring" frameborder="0" allowfullscreen></iframe></div>
+		<p>The Student Mentoring and Research Teams (SMART) program matches graduate students with undergrads to assist in their original research and provides critical summer funding.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://pe.berkeley.edu/" target="_blank">Improve your health and be well!</a></h3>
+		<img src="/2024-25/gallery/promos/all-PE-23-3-thumb.jpg" alt="" />
+		<p>The Physical Education program is dedicated to helping students foster healthy lifestyles. We offer a minor in Health and Wellness and a variety of courses in Dance, Combatives, Fitness, Sports, and Aquatics from beginning to advanced levels.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="" target="_blank">PROMOS FOR GRADUATE PAGES:</a></h3>
+		<p>The following are promos particularly suited for graduate pages.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://gradlectures.berkeley.edu/" target="_blank">Berkeley Graduate Lectures</a></h3>
+		<img src="/2024-25/gallery/promos/Paul-Butler-20-thumb.jpg" alt="" />
+		<p>Watch, listen, and learn. Since 1909, distinguished guests have visited UC Berkeley to speak on a wide range of topics, from philosophy to the sciences.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://grad.berkeley.edu/admissions/choose-berkeley/" target="_blank">Why Choose Berkeley?</a></h3>
+		<img src="/2024-25/gallery/promos/Why-Choose-Berkeley-20-thumb.jpg" alt="" />
+		<p>Being a graduate student at Berkeley means being a part of a dynamic group of people who are passionate, curious and committed to their areas of study. Berkeley has more recipients of National Science Foundation Graduate Research Fellowships and Ford Foundation Diversity Fellowships than any other public or private institution.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://grad.berkeley.edu/programs/rankings-stats/" target="_blank">A Berkeley Education</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/1l18jnBYgWw" title="A Berkeley Education" frameborder="0" allowfullscreen></iframe></div>
+		<p>The diverse backgrounds and passions of our faculty and students support the excellence that makes Berkeley second to none in its breadth, depth, and reach of scholarship, research, and public service — in its impact on California and the U.S., as well as around the globe.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://grad.berkeley.edu/professional-development/about-gpd/" target="_blank">Graduate Professional Development Program (GPD)</a></h3>
+		<img src="/2024-25/gallery/promos/GPD-20-thumb.jpg" alt="" />
+		<p>GPD supports Berkeley’s students throughout their graduate studies as they develop skills and competencies sought by employers in a wide range of fields.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://grad.berkeley.edu/professional-development/mentoring/" target="_blank">Graduate Mentoring</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/PeG_6BVJ1Xg" title="Graduate Mentoring" frameborder="0" allowfullscreen></iframe></div>
+		<p>The Graduate Division partners with campus departments to sponsor and support innovative mentoring programs for graduate and undergraduate students.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="" target="_blank">UNDERGRADUATE PAGES:</a></h3>
+		<p>The following promos are primarily for undergraduate pages.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://artofwriting.berkeley.edu/" target="_blank">The Art of Writing</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-art-of-writing-thumb.png" alt="" />
+		<p>The Art of Writing offers advanced non-fiction undergraduate writing seminars. Faculty from across campus teach courses on specific topics in small groups of 12-15 students.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://www.berkeleyconnect.berkeley.edu/" target="_blank">Berkeley Connect for Undergraduates</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-berkeley-connect-for-undergraduates-thumb.jpg" alt="" />
+		<p>Pair up, get support, and discover shared academic interests. Berkeley Connect pairs undergraduate students with graduate student mentors.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://coursethreads.berkeley.edu/" target="_blank">Course Threads</a></h3>
+		<img src="/2024-25/gallery/promos/course-thread-promo-thumb.jpg" alt="" />
+		<p>Dive deep into a topic by exploring the intellectual themes that connect courses across departments and disciplines.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://decal.berkeley.edu/" target="_blank">DeCal</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-decal-thumb.jpg" alt="" />
+		<p>Join fellow Berkeley students who create and facilitate classes not addressed in the traditional curriculum — a Berkeley tradition since 1965.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://lsdiscovery.berkeley.edu/" target="_blank">Discovery Courses</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-discovery-courses-thumb.jpg" alt="" />
+		<p>Engage and ignite your mind! Designed for non-experts and taught by some of Berkeley’s top professors.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://fpf.berkeley.edu/" target="_blank">Fall Program for First Semester (FPF)</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/GFsb1ajKVSQ" title="Fall Program for First Semester (FPF)" frameborder="0" allowfullscreen></iframe></div>
+		<p>Think big, start small. FPF offers a close-knit, collaborative community, smaller class sizes for high-impact learning, stimulating and/or diverse/broad first-year curricula, and support from advisors and peer ambassadors.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://fss.berkeley.edu/" target="_blank">Freshman and Sophomore Seminars</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/4skzWSVcf8o" title="Freshman and Sophomore Seminars" frameborder="0" allowfullscreen></iframe></div>
+		<p>Explore what interests you in these small, interactive courses taught by world-class Berkeley faculty.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://lsadvising.berkeley.edu/appointments-advice" target="_blank">Schedule an L&S Advising Appointment</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-ls-advising-thumb.jpg" alt="" />
+		<p>Drop-in advising is available at 206 Evans Hall, and same-day advising is available at 156 Dwinelle Hall.  Click to learn more about our Undergraduate Advising Services.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://vcue.berkeley.edu/committees-initiatives/major-maps-project/my-major-map" target="_blank">Major Maps</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-major-maps-19-2-thumb.jpg" alt="" />
+		<p>Major Maps include tips and resources for students to consider, including which types of courses to take (and when), campus and community opportunities, career planning resources, and more.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://onthesamepage.berkeley.edu/" target="_blank">On the Same Page</a></h3>
+		<img src="/2024-25/gallery/promos/on-the-same-page-24-1-thumb.jpg" alt="" />
+		<p>Share an intellectual experience with fellow students and faculty by watching the film "Oppenheimer," signing up for L&S 10: The On the Same Page Course, and participating in fall program activities.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://scholarships.berkeley.edu/" target="_blank">Prestigious Scholarships</a></h3>
+		<img src="/2024-25/gallery/promos/prestigious-scholarships-promo-19-1-thumb.jpg" alt="" />
+		<p>The Prestigious Scholarships Program supports undergraduate students from across the University in their applications for nationally and internationally competitive scholarships. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://slc.berkeley.edu/" target="_blank">Berkeley Student Learning Center</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-student-learning-center-thumb.jpg" alt="" />
+		<p>Find a tutor, join a study group, receive support on writing assignments and engage with fellow students at the Berkeley Student Learning Center.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://twitter.com/berkeleyguide" target="_blank">Suggested Classes</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-suggested-classes-19-1-thumb.jpg" alt="" />
+		<p>Follow @BerkeleyGuide on Twitter to see high-interest classes with open seats.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://ucdc.berkeley.edu/" target="_blank">UCDC Program</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-ucdc-program-thumb.jpg" alt="" />
+		<p>Want to try something different for a semester? Intern and take classes in Washington, DC!</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://research.berkeley.edu/urap/" target="_blank">Undergraduate Research</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-undergraduate-research-thumb.jpg" alt="" />
+		<p>Develop your passion and skills for research! The Undergraduate Research Apprentice Program (URAP) connects undergraduates with faculty-initiated research in every field of knowledge.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://scholarships.berkeley.edu/overview" target="_blank">Rhodes, Marshall, Mitchell & Churchill Scholarships</a></h3>
+		<img src="/2024-25/gallery/promos/OURS-scholarship promo-20-thumb.jpg" alt="" />
+		<p>Have you considered graduate school in the UK or Ireland? The Rhodes, Marshall, Mitchell, and Churchill Scholarships fully fund graduate study in the UK and Ireland.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://crossenroll.universityofcalifornia.edu" target="_blank">Cross-campus Enrollment</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-cross-campus-enrollment-thumb.jpg" alt="" />
+		<p>Cross-campus enrollment allows Berkeley students to take online courses for credit across the UC system.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="" target="_blank">SPECIFIC DEPARTMENTS:</a></h3>
+		<p>These promos were created for specific departments, groups or colleges, but anyone can use them!</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/anthropology" target="_blank">Visit the George and Mary Foster Anthropology Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-anthropology-library-thumb.jpg" alt="" />
+		<p>Enjoy over 80,000 volumes supporting anthropological research while relaxing in a beautiful space.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://hearstmuseum.berkeley.edu/" target="_blank">Phoebe A. Hearst Museum of Anthropology</a></h3>
+		<img src="/2024-25/gallery/promos/dept-hearst-museum-of-anthropology-thumb.jpg" alt="" />
+		<p>At the Hearst Museum, visitors gain a deep understanding of diverse responses through time and across cultures to humanity’s fundamental questions.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/art-history-classics" target="_blank">Visit the Art History and Classics Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-art-history-classics-library-thumb.jpg" alt="" />
+		<p>The Fine Arts Collections contains more than 180,000 volumes, and it directly supports programs in Art History, Art Practice. Classics, and Ancient History and Mediterranean Archaeology.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/bioscience" target="_blank">Visit the Marian Koshland Bioscience, Natural Resources, and Public Health Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-bioscience-natural-resources-library-thumb.jpg" alt="" />
+		<p>Located in the Valley Life Sciences Building, this is one of the largest specialty libraries on campus, featuring materials in molecular and cell biology, environmental science, physiology, ecology and nutrition.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/business" target="_blank">Check out the Thomas J. Long Business Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-business-library-thumb.jpg" alt="" />
+		<p>The Thomas J. Long Business Library is your hub for business information. We source the highest quality resources — academic, professional, print and online — for conducting business research.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/chemistry" target="_blank">The Chemistry and Chemical Engineering Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-chemistry-chemical-engineering-library-thumb.jpg" alt="" />
+		<p>Browse through over 88,000 volumes and 2,300 journal titles in chemistry and chemical engineering, and access support for your research needs.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://complit.berkeley.edu/" target="_blank">Comparative Literature Undergraduate Major </a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/kBsPpG954_4" title="Comparative Literature Undergraduate Major " frameborder="0" allowfullscreen></iframe></div>
+		<p>Comparative Literature students and faculty offer their perspectives on the field.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/earth-sciences" target="_blank">Browse the Earth Sciences and Map Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-earth-sciences-map-library-thumb.jpg" alt="" />
+		<p>The research-level collections contain more than 470,000 maps and air photos, and 140,000 volumes covering physical geography and the geosciences.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.econ.berkeley.edu/" target="_blank">Economics Undergraduate Major Advising</a></h3>
+		<img src="/2024-25/gallery/promos/ugrad-econ-19-1-thumb.jpg" alt="" />
+		<p>Economics undergraduate advisers present basic information for new students. You can also meet them in person!<br /><br /></p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/engineering" target="_blank">Visit the Engineering Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-engineering-library-thumb.jpg" alt="" />
+		<p>The Kresge Engineering Library has quiet study spaces as well as group study rooms with white boards and presentation displays for collaborative work.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/environmental-design-archives" target="_blank">Study at the Environmental Design Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-environmental-design-library-thumb.jpg" alt="" />
+		<p>The Environmental Design Library is one of the premier architecture, landscape architecture, and city and regional planning libraries in North America. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/ethnic-studies" target="_blank">Explore the Ethnic Studies Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-ethnic-studies-library-thumb.jpg" alt="" />
+		<p>The Library is composed of the Asian American Studies Collections, the Chicano Studies Collection, the Comparative Ethnic Studies Collection, and the Native American Studies Collection.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://forestrycamp.berkeley.edu/" target="_blank">Forestry Summer Field Program</a></h3>
+		<img src="/2024-25/gallery/promos/dept-forestry-summer-field-program-thumb.jpg" alt="" />
+		<p>Learn about the ecology and management of forests for wildlife, fire protection, timber, and other resources at the Forestry Field Camp. This eight-week summer program in the Sierra Nevada features upper division courses and fieldwork.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://jmp.berkeley.edu" target="_blank">UC Berkeley-UCSF Joint Medical Program</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/bRrC_0Fit78" title="UC Berkeley-UCSF Joint Medical Program" frameborder="0" allowfullscreen></iframe></div>
+		<p>Students talk about learning medicine through patient cases while pursuing a master's degree.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/governmental-studies" target="_blank">Visit the Library of the Institute of Governmental Studies</a></h3>
+		<img src="/2024-25/gallery/promos/dept-institute-of-governmental-studies-library-thumb.jpg" alt="" />
+		<p>The IGS Library, with more than 400,000 volumes, is one of the nation’s major collections in public administration, public affairs, and public policy. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.law.berkeley.edu/library.htm" target="_blank">The Berkeley Law Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-law-library-thumb.jpg" alt="" />
+		<p>The Law Library, home to the world-renowned Robbins Collection of rare books and manuscripts in civil and religious law, is rich in legal history and common law material. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://magnes.berkeley.edu/" target="_blank">The Magnes Collection of Jewish Art and Life</a></h3>
+		<img src="/2024-25/gallery/promos/dept-magnes-collection-thumb.jpg" alt="" />
+		<p>Located in the downtown Berkeley arts district one block west of campus, the Magnes has diverse archive, library, and museum holdings.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/bancroft/mark-twain-papers" target="_blank">Check out the Mark Twain Papers</a></h3>
+		<img src="/2024-25/gallery/promos/dept-mark-twain-papers-thumb.jpg" alt="" />
+		<p>Held in the Bancroft Library, the Mark Twain Papers contain the voluminous private papers of Samuel Langhorne Clemens.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/math" target="_blank">Visit the Mathematics Statistics Library in Evans</a></h3>
+		<img src="/2024-25/gallery/promos/dept-mathematics-statistics-library-thumb.jpg" alt="" />
+		<p>This collection of over 90,000 volumes and thousands of ebooks covers all areas of pure and applied mathematics, from algebra to theoretical statistics.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/media-resources-center" target="_blank">The Media Resources Center</a></h3>
+		<img src="/2024-25/gallery/promos/dept-media-resources-center-thumb.jpg" alt="" />
+		<p>Visit the Media Resources Center in Moffitt Library to access UC Berkeley's many collections of DVDs, videocassettes, streamed audio and video, and CDs. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/music" target="_blank">Tune in at the Jean Gray Hargrove Music Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-music-library-thumb.jpg" alt="" />
+		<p>These collections contain some 200,000 volumes of books and printed music, 50,000 sound and video recordings, and 30,000 microforms.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/newspapers-microforms" target="_blank">Explore the Newspapers & Microforms Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-newspapers-microforms-library-thumb.jpg" alt="" />
+		<p>The collections include more than 100 active newsprint subscriptions and over 900 titles archived on microfilm.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://optometry.berkeley.edu/academics/community-outreach/" target="_blank">Optometry Community Outreach</a></h3>
+		<img src="/2024-25/gallery/promos/dept-optometry-health-sciences-library-thumb.jpg" alt="" />
+		<p>Our goal is to provide valuable clinical training for our students as they serve those segments of the local population who have only limited access to health care due to lack of health insurance, low income, disability, or other restrictions.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/physics-astronomy" target="_blank">Explore the Physics-Astronomy Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-physics-astronomy-library-thumb.jpg" alt="" />
+		<p>The Physics-Astronomy Library in the Physics North building features materials in astrophysics, cosmology, nanoscience, planetary science, and theoretical high energy physics.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://publichealth.berkeley.edu/about/visit/" target="_blank">Visit the School of Public Health</a></h3>
+		<img src="/2024-25/gallery/promos/Berkeley_Way_West-thumb.jpg" alt="" />
+		<p>Visit the School of Public Health and immerse yourself in our school, the vibrant UC Berkeley campus, the city of Berkeley, and the surrounding Bay Area.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://igs.berkeley.edu/events/research-seminars/race-ethnicity-and-immigration-colloquium" target="_blank">Race, Ethnicity and Immigration Colloquium</a></h3>
+		<img src="/2024-25/gallery/promos/dept-race-ethnicity-immigration-colloquium-thumb.jpg" alt="" />
+		<p>Campus community members are invited to hear monthly speakers report on research touching on various aspects of race, ethnicity, and immigration.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="http://calteach.berkeley.edu/" target="_blank">See What Cal Teach is All About!</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/iGMyCUBuDqM" title="See What Cal Teach is All About!" frameborder="0" allowfullscreen></iframe></div>
+		<p>Cal Teach is making a difference in science and math education. Focused on the practice, our classes get you into a classroom from day one. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://www.lib.berkeley.edu/visit/social-research" target="_blank">Check out the Social Research Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-social-research-library-thumb.jpg" alt="" />
+		<p>Enjoy the peace and sunlight of a beautiful reading room while surrounded by a large research collection servicing the UC Berkeley School of Social Welfare.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://itslibrary.berkeley.edu/home" target="_blank">Transportation Studies Library</a></h3>
+		<img src="/2024-25/gallery/promos/dept-transportation-studies-library-thumb.jpg" alt="" />
+		<p>Established in 1948, The Institute of Transportation Studies Library houses one of the largest transportation collections in the United States.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://cdss.berkeley.edu/discovery" target="_blank">CDSS Discovery</a></h3>
+		<img src="/2024-25/gallery/promos/Supportal-24-1-thumb.jpg" alt="" />
+		<p>The Discovery Program incubates and accelerates high-impact research in academic, government, non-profit, and industry projects worldwide while providing UC Berkeley students with real-world research experiences and mentorship opportunities.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://discovery.berkeley.edu/student-discovery-stories" target="_blank">Berkeley Discovery</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/707MXy-QYzY" title="Berkeley Discovery" frameborder="0" allowfullscreen></iframe></div>
+		<p>What is your discovery project? Check out this collection of short videos, where undergraduates talk about their hands-on discovery projects as researchers, artists, inventors, community activists, and entrepreneurs. </p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://lsfirstyear.berkeley.edu/" target="_blank">L&S First-Year Pathways</a></h3>
+		<div class="video"><iframe width="272" height="153" src="https://www.youtube.com/embed/Msxzz4_dUg8?si=A9fchLwyIgYfILPE" title="L&S First-Year Pathways" frameborder="0" allowfullscreen></iframe></div>
+		<p>Find your people, your place, and your passions. L&S First-Year Pathways consists of three courses — linked by a common theme — that you take in your first semester at Berkeley.</p>
+	</div>
+	<div class="promo clearfix">
+		<h3><a href="https://supportal.berkeley.edu/" target="_blank">Check Out Supportal</a></h3>
+		<img src="/2024-25/gallery/promos/Supportal-24-1-thumb.jpg" alt="" />
+		<p>When campus community members have a concern or encounter an issue, navigating UC Berkeley can feel overwhelming. Supportal is a navigational aid designed to quickly get anyone on campus to the right resource to address their concern or challenge.</p>
+	</div>
+	<!--
+		<div class="promo clearfix">
+			<h3>Choose Berkeley Graduate Education</h3>
+			<div class="video"><iframe width="272" height="153" src="//www.youtube.com/embed/6UElneAsMVc" frameborder="0" allowfullscreen></iframe></div>
+			<p>Top-ranked programs, world-class faculty, and a richly diverse student community converge in one of the world's most innovative regions.</p>
+			<a class="button" href="http://www.grad.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Berkeley Research</h3>
+			<img src="/2024-25/images/widgets/GradResearch.jpg" alt="" />
+			<p>Our world-class faculty and researchers are changing the way we understand and interact with the world.</p>
+			<a class="button" href="http://vcresearch.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Berkeley Connect for Graduate Students</h3>
+			<img src="/2024-25/images/widgets/GradConnect.jpg" alt="" />
+			<p>Pair up, get support and discover shared academic interests. Senior faculty mentor graduate fellows, who in turn mentor undergraduate students.</p>
+			<a class="button" href="http://www.berkeleyconnect.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Disabled Students' Program</h3>
+			<img src="/2024-25/images/widgets/Disabled.jpg" alt="" />
+			<p>Committed to ensuring that all students have equal access to educational opportunities at UC Berkeley.</p>
+			<a class="button" href="http://dsp.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Berkeley Graduate Lectures</h3>
+			<img src="/2024-25/images/widgets/Lectures.jpg" alt="" />
+			<p>Listen and learn. Since 1909, distinguished guests have visited UC Berkeley to speak on a wide range of topics, from philosophy to the sciences.</p>
+			<a class="button" href="http://gradlectures.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>On the Same Page</h3>
+			<div class="video"><iframe width="272" height="153" src="//www.youtube.com/embed/Jd_hKyHfAnA" frameborder="0" allowfullscreen></iframe></div>
+			<p>Share an intellectual experience with faculty and fellow students by reading the same book and participating in discussions, events and courses around a common theme.</p>
+			<a class="button" href="http://fsm-onthesamepage.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Berkeley Connect for Undergraduates</h3>
+			<img src="/2024-25/images/widgets/UGConnect.jpg" alt="" />
+			<p>Pair up, get support and discover shared academic interests. Berkeley Connect pairs undergraduate students with graduate student mentors.</p>
+			<a class="button" href="http://www.berkeleyconnect.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Undergraduate Research</h3>
+			<img src="/2024-25/images/widgets/UGResearch.jpg" alt="" />
+			<p>Find your match! The Undergraduate Research Apprentice Program (URAP) helps match undergraduates to faculty researchers in every field of knowledge.</p>
+			<a class="button" href="http://research.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Freshman and Sophomore Seminars</h3>
+			<div class="video"><iframe width="272" height="153" src="//www.youtube.com/embed/4skzWSVcf8o" frameborder="0" allowfullscreen></iframe></div>
+			<p>Explore what interests you in these small, interactive courses taught by world-class Berkeley faculty.</p>
+			<a class="button" href="http://fss.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Discovery Courses</h3>
+			<img src="/2024-25/images/widgets/Discovery.jpg" alt="" />
+			<p>Engage and ignite your mind! Designed for non-experts and taught by some of Berkeley’s top professors.</p>
+			<a class="button" href="http://lsdiscovery.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>DeCal</h3>
+			<img src="/2024-25/images/widgets/DeCal.jpg" alt="" />
+			<p>Join fellow Berkeley students who create and facilitate classes not addressed in the traditional curriculum — a Berkeley tradition since 1965. </p>
+			<a class="button" href="http://www.decal.org/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Give to Cal</h3>
+			<img src="/2024-25/images/widgets/Give.jpg" alt="" />
+			<p>Support Berkeley’s commitment to excellence and opportunity! Make a secure online gift by choosing a giving opportunity...</p>
+			<a class="button" href="https://givetocal.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Disabled Students' Program</h3>
+			<img src="/2024-25/images/widgets/Disabled.jpg" alt="" />
+			<p>Committed to ensuring that all students have equal access to educational opportunities at UC Berkeley.</p>
+			<a class="button" href="http://dsp.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Berkeley Graduate Lectures</h3>
+			<img src="/2024-25/images/widgets/Lectures.jpg" alt="" />
+			<p>Listen and learn. Since 1909, distinguished guests have visited UC Berkeley to speak on a wide range of topics, from philosophy to the sciences.</p>
+			<a class="button" href="http://gradlectures.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Course Threads</h3>
+			<img src="/2024-25/images/widgets/Threads.jpg" alt="" />
+			<p>Dive deep into a topic by exploring the intellectual themes that connect courses across departments and disciplines.</p>
+			<a class="button" href="http://coursethreads.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Honor Code</h3>
+			<img src="/2024-25/images/widgets/Honor.jpg" alt="" />
+			<p>“As a member of the UC Berkeley community, I act with honesty, integrity, and respect for others.”</p>
+			<a class="button" href="http://www.asuc.org/honorcode/index.php" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Arts Research Center</h3>
+			<img src="/2024-25/images/widgets/Arts.jpg" alt="" />
+			<p>Explore the Arts Research Center at UC Berkeley —  a think tank for the arts and a genuinely interdisciplinary space.</p>
+			<a class="button" href="http://arts.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Berkeley Art Museum / Pacific Film Archive</h3>
+			<img src="/2024-25/images/widgets/BAM-PFA.jpg" alt="" />
+			<p>Through art and film programs, collections and research resources, BAM/PFA is the visual arts center of UC Berkeley.</p>
+			<a class="button" href="http://www.bampfa.berkeley.edu/" target="_blank">Learn More</a>
+		</div>
+		<div class="promo clearfix">
+			<h3>Cal Performances</h3>
+			<img src="/2024-25/images/widgets/Performances.jpg" alt="" />
+			<p>Immerse yourself in performances and programs from around the world that explore the intersections of education and the performing arts.</p>
+			<a class="button" href="http://calperformances.org/">Learn More</a>
+		</div>
+	-->
+	</div><!-- end .promo-blocks -->
+
+]]>
+</text>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+

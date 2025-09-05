@@ -1,0 +1,389 @@
+<?xml version="1.0"?>
+<courseleaf>
+
+<title>Computational Social Sciences (COMPSS)</title>
+
+
+<text>
+<![CDATA[  
+<h4>Courses</h4>
+<div id="sc_sccoursedescs">
+<div class="coursedescs_toggleAll notinpdf"><button class="btn_expandAll">Expand all course descriptions [+]</button><button class="btn_collapseAll">Collapse all course descriptions [-]</button></div>
+<div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss201" data-toggle="#cb_compss201">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 201</span> 
+<span class="title">Introduction to Computing</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss201">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025 8 Week Session, Summer 2024 Second 6 Week Session<br/>
+The Master of Computational Social Science program requires students to be proficient in the basic computing skills required for computational social science — this class aims to bring all entering students up to the required level of proficiency. It covers the process of setting up a computing environment for data science tasks, usage of Python for scientific programming, the ecosystem of common Python packages for</span><span class="deschide"> data science tasks, accessing data from different types of files, databases, and web scraping, APIs, and computing on remote systems.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Introduction to Computing:</span> Read More [+]</a>
+</p>
+<div id="637" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Design the processing of computing tasks for distributed and remote systems<br/>
+Determine which Python packages are appropriate for analyzing a given data set in tabular, image, textual, structured, geographic or network format<br/>
+Recognize the applicability and make use of techniques for extracting, scraping and crawling web data<br/>
+Set-up a computing environment appropriate for conducting data science analyses using Python and the ecosystem of Python data science packages<br/>
+Transform data from various sources into a form appropriate for analysis and training machine learning models<br/>
+Write modular, performance and idiomatic Python code for data science tasks</p></div>
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Summer:</strong> 6 weeks - 6-9 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Six to nine hours of lecture per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Introduction to Computing:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss202" data-toggle="#cb_compss202">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 202</span> 
+<span class="title">Introduction to Applied Statistics</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss202">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Summer 2025 8 Week Session, Summer 2024 Second 6 Week Session<br/>
+Statistical analysis is the backbone of applied scientific thought, and it also features prominently in business and policy, both historically and today. This course aims to help bring all entering MaCSS students up to the required level of proficiency in applied statistics to be successful in their coursework and future careers. Students will develop the statistical intuition and analytical techniques to achieve proficiency</span><span class="deschide"> in programming in R with Jupyter notebooks and with RStudio, univariate statistics, measurement reliability and validity, sampling and inference, hypothesis testing, and linear regression.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Introduction to Applied Statistics:</span> Read More [+]</a>
+</p>
+<div id="105" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Apply statistical analysis tools to answer the problem<br/>
+Develop critical thinking skills<br/>
+Identify relevant statistical information associated with a problem<br/>
+<br/>
+Summarize quantitative and qualitative data accurately, responsibly, and effectively</p></div>
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Summer:</strong> 6 weeks - 6-9 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Six to nine hours of lecture per week for 6 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Introduction to Applied Statistics:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss211" data-toggle="#cb_compss211">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 211</span> 
+<span class="title">Advanced Computing</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss211">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024<br/>
+Predictive models are a core tool for computational social scientists. This class aims to provide students with a practitioner’s level of understanding of different models and techniques: which methods exist, how they relate to each other, the shortcomings they may have, and their most relevant applications. The focus is on methods which are used in practice in industry, which tend to be off-the-shelf rather than cutting edge, and are often chosen for reliability</span><span class="deschide"> and ease of use rather than performance.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Advanced Computing:</span> Read More [+]</a>
+</p>
+<div id="991" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span> or passing the computing waiver exam</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Advanced Computing:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss211b" data-toggle="#cb_compss211b">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 211B</span> 
+<span class="title">Data Visualization</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss211b">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025<br/>
+In this course, students will learn to create effective visualizations for both analysis of data and communication of findings.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Data Visualization:</span> Read More [+]</a>
+</p>
+<div id="790" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> Apply appropriate visualization techniques for exploratory data analysis, including understanding distributions and relationships, and identifying patterns and anomalies<br/>Create effective visualizations using Tableau and code-based libraries in R and/or Python<br/>Critically evaluate visualizations created by others, identifying both effective techniques and problematic design choices that may mislead viewers<br/>Design explanatory charts that clearly convey insights to intended audiences, and organize these visualizations into coherent narratives for presentation</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Passing grade in <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span> (Introduction to Computing) and <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span> (Introduction to Applied Statistics), or waiver exams for those courses</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of seminar per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of seminar per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Data Visualization:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss212" data-toggle="#cb_compss212">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 212</span> 
+<span class="title">Applied Statistics I</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss212">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024<br/>
+As social scientists we study human behavior and its consequences on others and the world around us - both physical (e.g. the environment) and non-physical (e.g. currency markets). In order to test hypotheses of interest, one needs to choose the right tool for the right problem in order to come up with a valid answer to the question(s) one is asking. The goal of this course is to get students to: identify a problem or research question of interest, formulate</span><span class="deschide"> a testable hypothesis, characterize the data generating process, chose the correct statistic to test their hypothesis, carefully characterize the data to conduct their test, conduct their test using software, correctly interpret test results, and write up or present their findings.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Applied Statistics I:</span> Read More [+]</a>
+</p>
+<div id="565" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span> and <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Applied Statistics I:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss213" data-toggle="#cb_compss213">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 213</span> 
+<span class="title">Data, Ethics and Society</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss213">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024<br/>
+If knowledge is power, then what is data? In this course, we will examine the power that lies within data and learn to recognize and manage the many ways data shape and are shaped by power relations in organizations and more broadly in society. As someone using data in applied settings, you will play an important role in determining how data are used and how the risks and benefits of analysis are balanced within organizations. We will learn from approaches</span><span class="deschide"> taken by scholars, data science practitioners, and regulators, and we will devise our own ways to answer these questions.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Data, Ethics and Society:</span> Read More [+]</a>
+</p>
+<div id="470" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Anticipate or identify ethical tensions related to their analyses<br/>
+Be recognized as data science professionals with high levels of integrity and intellectual rigor<br/>
+Clearly communicate the ethical tensions present when designing research questions, protocols, and analysis<br/>
+Make well-reasoned and actionable recommendations about how to make necessary trade-offs, and how to minimize the risks associated with recommendations</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span>, <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Data, Ethics and Society:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss214a" data-toggle="#cb_compss214a">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 214A</span> 
+<span class="title">Computational Social Science 1A</span> 
+<span class="hours">1.5 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss214a">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Fall 2025, Fall 2024<br/>
+This course will cover issues that often arise in analyzing data about larger aggregates, primarily regions or countries, companies, and government agencies. How do these different aggregates interact in market and non-market spaces? How do resources (financial, network), culture (norms, values, expectations, symbols), and power and politics (formal authority, informal power) affect such interactions?<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Computational Social Science 1A:</span> Read More [+]</a>
+</p>
+<div id="691" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span>, <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 7 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for seven weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Computational Social Science 1A:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss214b" data-toggle="#cb_compss214b">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 214B</span> 
+<span class="title">Computational Soc Sci 1B</span> 
+<span class="hours">1.5 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss214b">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024<br/>
+This course will cover concepts and tools needed to understand how individuals, households, and other small groups behave and interact. Specific applications include when and how people vote, what people choose to buy and at what price, and how they interact in various social networks. It will pay special attention to how such behavior varies depending on gender, race, education, and income. And it will introduce students to interpersonal networks: how they</span><span class="deschide"> arise and evolve, how they are structured, and what their effects are on individual and group behavior.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Computational Soc Sci 1B:</span> Read More [+]</a>
+</p>
+<div id="293" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span>, <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 7 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for seven weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Computational Soc Sci 1B:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss215" data-toggle="#cb_compss215">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 215</span> 
+<span class="title">Career Development I</span> 
+<span class="hours">2 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss215">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Fall 2025, Fall 2024<br/>
+This course is designed to provide students with the tools to strategically plan their careers at the crossroads of data science and social science. Through a blend of self-discovery, career exploration, and targeted skill enhancement, students will emerge with a clear, strategic plan for their professional future. This course will involve a blend of self-discovery, career exploration, and skill development. The course is structured to help students understand</span><span class="deschide"> their interests, values, and skills, and how these align with various career paths.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Career Development I:</span> Read More [+]</a>
+</p>
+<div id="192" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span>, <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 9 weeks - 2 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Two hours of lecture per week for nine weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Career Development I:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss221" data-toggle="#cb_compss221">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 221</span> 
+<span class="title">Data Visualization</span> 
+<span class="hours">2 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss221">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Spring 2025<br/>
+In this course, students will learn to create charts that effectively communicate insights, to ensure that their data science work has impact.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Data Visualization:</span> Read More [+]</a>
+</p>
+<div id="983" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Student Learning Outcomes:</strong> Combine a sequence of charts with a narrative, to tell a complete story based on data.<br/>
+Create these chart types using popular libraries in R and Python.<br/>
+Design explanatory charts that convey a point to an intended audience, including effective use of text and color.<br/>
+Evaluate charts created by others and detect instances of poor or misleading design.<br/>
+Understand the main types of charts (including maps and tables) and how to choose the right chart for representing different kinds of data.<br/></p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> A grade of C+ or better in the following courses: <span class="code_bubble" data-code-bubble="COMPSS 211">COMPSS 211</span>: Advance Computing <span class="code_bubble" data-code-bubble="COMPSS 212">COMPSS 212</span>: Applied Statistics I COMPSS 213: Data, Ethics and Society <span class="code_bubble" data-code-bubble="COMPSS 214A">COMPSS 214A</span>: Computational Social Science 1A <span class="code_bubble" data-code-bubble="COMPSS 214B">COMPSS 214B</span>: Computational Social Science 1B <span class="code_bubble" data-code-bubble="COMPSS 215">COMPSS 215</span>: Career Development I</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 10 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Data Visualization:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss222" data-toggle="#cb_compss222">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 222</span> 
+<span class="title">Applied Statistics II</span> 
+<span class="hours">3 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss222">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025<br/>
+This course continues with the development of applied statistical methods appropriate for program evaluation and social science research initiated in <span class="code_bubble" data-code-bubble="COMPSS 212">COMPSS 212</span>: Applied Statistics I. Topics may include the design of randomized control trials (RCTs), logistic regression, the Bayesian bootstrap, average treatment effect (ATE) estimation under unconfoundedness, local average treatment effects (LATE) and the method of instrumental variables, regression discontinuity</span><span class="deschide"> design (RDD), quantile regression and discrete hazard analysis. Instruction will involve a mix of theory, illustration and application.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Applied Statistics II:</span> Read More [+]</a>
+</p>
+<div id="43" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> A grade of C+ or better in the following courses: <span class="code_bubble" data-code-bubble="COMPSS 211">COMPSS 211</span>: Advance Computing <span class="code_bubble" data-code-bubble="COMPSS 212">COMPSS 212</span>: Applied Statistics I COMPSS 213: Data, Ethics and Society <span class="code_bubble" data-code-bubble="COMPSS 214A">COMPSS 214A</span>: Computational Social Science 1A <span class="code_bubble" data-code-bubble="COMPSS 214B">COMPSS 214B</span>: Computational Social Science 1B <span class="code_bubble" data-code-bubble="COMPSS 215">COMPSS 215</span>: Career Development I</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Applied Statistics II:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss223" data-toggle="#cb_compss223">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 223</span> 
+<span class="title">Ethics, Data, and Society</span> 
+<span class="hours">2 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss223">
+
+<p class="courseblockdesc"><span class="descshow">Terms offered: Not yet offered<br/>
+This course covers the essentials of ethical decision making in data ethics from obtaining consent from participants to communicating findings with stakeholders. It also covers special cases, such as collecting data online and protecting privacy when predicting personal traits.<br/></span><br/>
+
+ <a href="" class="btn-readmore"><span>Ethics, Data, and Society:</span> Read More [+]</a>
+</p>
+<div id="642" class="coursedetails" aria-expanded="false">
+
+
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 10 weeks - 3 hours of seminar per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of seminar per week for 10 weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Ethics, Data, and Society:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss224a" data-toggle="#cb_compss224a">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 224A</span> 
+<span class="title">Forced Out: Decoding Housing Displacement through Data</span> 
+<span class="hours">1.5 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss224a">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025<br/>
+Residential displacement is the involuntary relocation of residents from their homes or neighborhoods due to factors beyond their control. The consequences of displacement are dire and reinforces racial, ethnic, gender, and economic disparities. This course merges social and data science to help you understand the origins, drivers, and indicators of displacement in the US as well as train you on how to measure and visualize it for a stakeholder audience. You will</span><span class="deschide"> be introduced to the leading research on displacement and will exercise computational social science skills to conduct data wrangling, spatial analysis, statistical modeling, and visualization. These skills are translatable to many other topics and data science applications.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Forced Out: Decoding Housing Displacement through Data:</span> Read More [+]</a>
+</p>
+<div id="886" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Passing grade (C+ or better) on <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span> and <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span> or passing grade on waiver exams for these courses</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 7 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for seven weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Forced Out: Decoding Housing Displacement through Data:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss224b" data-toggle="#cb_compss224b">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 224B</span> 
+<span class="title">Quantitative Political Risk Analysis</span> 
+<span class="hours">1.5 Unit</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss224b">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025<br/>
+The “political risk” industry is a prominent application of political science, macroeconomics, and political economy in the private sector. While political risk analysis is still mostly qualitative, its growing importance to commercial outcomes has spurred a limited but growing use of quantitative methods. This course provides an overview of (i) country/political risk industry, (ii) current applications of data science and machine learning in the industry; and (iii)</span><span class="deschide"> the quantitative methods behind most of these applications. The course will both provide MaCSS students an introduction to career opportunities in this domain as well as a practical toolkit for risk analysis.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Quantitative Political Risk Analysis:</span> Read More [+]</a>
+</p>
+<div id="89" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Passing grade (C+ or better) on boot-camp courses or passing grade on waiver exams for <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span> (Introduction to Computing) and <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span> (Introduction to Applied Statistics). This includes familiarity with either R or Python</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 7 weeks - 3 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of lecture per week for seven weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Quantitative Political Risk Analysis:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss225" data-toggle="#cb_compss225">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 225</span> 
+<span class="title">Mastering the Corporate Arena: Strategic Skills for Professional Success</span> 
+<span class="hours">2 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss225">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025<br/>
+An engaging 9-week course tailored to empower you with a deep understanding &amp; the necessary skills to navigate &amp; excel in the complex corporate landscape. This course is meticulously designed to cover key aspects such as understanding diverse corporate cultures, mastering effective communication, leveraging office politics positively, &amp; building influential leadership traits. You'll gain practical experience through case studies of real-world corporate</span><span class="deschide"> scenarios, participate in simulations that hone decision-making &amp; conflict-resolution skills, &amp; receive personalized feedback from experienced professionals. We also focus on personal development, teaching strategies for managing work-life balance, enhancing productivity, &amp; avoiding burnout.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Mastering the Corporate Arena: Strategic Skills for Professional Success:</span> Read More [+]</a>
+</p>
+<div id="353" class="coursedetails" aria-expanded="false">
+<div class="course-section"><p class="course-heading"><strong>Objectives &amp; Outcomes</strong></p><p><strong>Course Objectives:</strong> Cultivate advanced communication and negotiation skills to effectively manage and lead diverse teams.<br/>Develop and implement strategies for personal and professional growth.<br/>Engage with industry leaders and experts to gain practical insights and skills.<br/>Enhance the ability to analyze and adapt to various corporate cultures, ensuring alignment with personal and organizational values.<br/>Implement robust personal management strategies that prioritize sustainable productivity and healthful work-life balance.<br/>Navigate the complexities of corporate environments effectively.</p></div>
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> Computational Social Science (COMPSS) 215</p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 9 weeks - 2 hours of lecture per week</p><!--<p class=""><strong>Additional Format:</strong> Two hours of lecture per week for nine weeks.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Mastering the Corporate Arena: Strategic Skills for Professional Success:</span> Read Less [-] </a></p></div>
+</div>
+</div><div class="courseblock">
+<button class="btn_toggleCoursebody" aria-expanded="false" aria-controls="cb_compss230" data-toggle="#cb_compss230">
+<h3 class="courseblocktitle">
+<span class="code">COMPSS 230</span> 
+<span class="title">Capstone Project</span> 
+<span class="hours">4 Units</span>
+</h3>
+</button>
+<div class="coursebody" aria-hidden="true" id="cb_compss230">
+
+<p class="courseblockdesc"><span class="descshow overflow">Terms offered: Spring 2025<br/>
+In this capstone course, students will harness the comprehensive skill set developed throughout their Master of Computational Social Science (MaCSS) program to undertake a significant analytical project with real-world applications. Students will work in small teams, but on individual projects, and will experience work practices such as pair-programming, rubber-ducking, white-boarding, coding with an AI co-pilot, and collaborative analysis review practices. Accessing</span><span class="deschide"> public data sources and interacting with organizations that do work in this field, students will produce a comprehensive, well-documented portfolio project that demonstrates their capability to contribute useful tools or insights to the field of social sciences.</span><br/>
+
+ <a href="" class="btn-readmore"><span>Capstone Project:</span> Read More [+]</a>
+</p>
+<div id="1" class="coursedetails" aria-expanded="false">
+
+<div class="course-section"><p class="course-heading"><strong>Rules &amp; Requirements</strong></p><p><strong>Prerequisites:</strong> <span class="code_bubble" data-code-bubble="COMPSS 201">COMPSS 201</span>, <span class="code_bubble" data-code-bubble="COMPSS 202">COMPSS 202</span></p></div>
+<div class="course-section"><p class="course-heading"><strong>Hours &amp; Format</strong></p><p><strong>Fall and/or spring:</strong> 15 weeks - 3 hours of workshop per week</p><!--<p class=""><strong>Additional Format:</strong> Three hours of workshop per week.</p>--></div>
+<div class="course-section"><p class="course-heading"><strong>Additional Details</strong></p><p><strong>Subject/Course Level:</strong> Computational Social Sciences/Graduate</p><p><strong>Grading:</strong> Letter grade. </p></div>
+<p><a href="" class="btn-readless"><span>Capstone Project:</span> Read Less [-] </a></p></div>
+</div>
+</div></div>
+  
+]]>
+</text>
+<faculty>
+<![CDATA[
+]]>
+</faculty>
+</courseleaf>
+
